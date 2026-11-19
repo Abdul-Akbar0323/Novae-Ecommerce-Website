@@ -1,0 +1,5153 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Essential Oversized Jacket",
+      "slug": "essential-oversized-jacket",
+      "category": "fashion",
+      "collection": [
+        "essentials",
+        "urban"
+      ],
+      "description": "A perfectly balanced oversized jacket crafted from premium cotton twill. Features a relaxed silhouette with structured shoulders, concealed snap buttons, and deep utility pockets. The garment-washed finish gives it a lived-in feel from day one. Designed for layering across seasons.",
+      "shortDescription": "Premium cotton twill jacket with relaxed silhouette and utility pockets.",
+      "price": 189,
+      "originalPrice": 249,
+      "discount": 24,
+      "rating": 4.8,
+      "reviewCount": 124,
+      "images": [
+        "/images/products/1-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Charcoal",
+          "hex": "#374151"
+        },
+        {
+          "name": "Sand",
+          "hex": "#d6d3d1"
+        },
+        {
+          "name": "Olive",
+          "hex": "#57534e"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "100% Cotton Twill"
+        },
+        {
+          "label": "Weight",
+          "value": "380gsm"
+        },
+        {
+          "label": "Fit",
+          "value": "Oversized Relaxed"
+        },
+        {
+          "label": "Care",
+          "value": "Machine wash cold, hang dry"
+        },
+        {
+          "label": "Origin",
+          "value": "Portugal"
+        }
+      ],
+      "whatsIncluded": [
+        "Oversized Jacket",
+        "Garment Care Guide",
+        "Dust Bag"
+      ],
+      "stock": 45,
+      "badge": "bestseller",
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "2",
+      "name": "Minimal Cotton Overshirt",
+      "slug": "minimal-cotton-overshirt",
+      "category": "fashion",
+      "collection": [
+        "essentials"
+      ],
+      "description": "The ultimate layering piece. This minimal overshirt is cut from heavyweight organic cotton with a subtle brushed texture. Corozo buttons and a straight hem make it versatile enough to wear as a shirt or light jacket. The clean lines and neutral palette ensure it pairs with everything.",
+      "shortDescription": "Heavyweight organic cotton overshirt with brushed texture.",
+      "price": 129,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviewCount": 89,
+      "images": [
+        "/images/products/2-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#f5f5f4"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1e3a5f"
+        },
+        {
+          "name": "Stone",
+          "hex": "#a8a29e"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "100% Organic Cotton"
+        },
+        {
+          "label": "Weight",
+          "value": "280gsm"
+        },
+        {
+          "label": "Fit",
+          "value": "Regular"
+        },
+        {
+          "label": "Care",
+          "value": "Machine wash warm, tumble dry low"
+        },
+        {
+          "label": "Origin",
+          "value": "Turkey"
+        }
+      ],
+      "whatsIncluded": [
+        "Cotton Overshirt",
+        "Care Instructions"
+      ],
+      "stock": 62,
+      "badge": null,
+      "featured": true,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "3",
+      "name": "Everyday Knit Sweater",
+      "slug": "everyday-knit-sweater",
+      "category": "fashion",
+      "collection": [
+        "essentials"
+      ],
+      "description": "A sweater you will reach for every morning. Knitted from a luxurious blend of merino wool and cashmere, this piece offers exceptional softness and temperature regulation. The ribbed crew neck and cuffs maintain their shape wear after wear. Available in essential neutrals.",
+      "shortDescription": "Merino wool and cashmere blend sweater with ribbed details.",
+      "price": 165,
+      "originalPrice": 195,
+      "discount": 15,
+      "rating": 4.9,
+      "reviewCount": 203,
+      "images": [
+        "/images/products/3-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Cream",
+          "hex": "#fafaf9"
+        },
+        {
+          "name": "Mocha",
+          "hex": "#78716c"
+        },
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "70% Merino Wool, 30% Cashmere"
+        },
+        {
+          "label": "Weight",
+          "value": "Medium"
+        },
+        {
+          "label": "Fit",
+          "value": "Regular"
+        },
+        {
+          "label": "Care",
+          "value": "Hand wash cold, lay flat to dry"
+        },
+        {
+          "label": "Origin",
+          "value": "Scotland"
+        }
+      ],
+      "whatsIncluded": [
+        "Knit Sweater",
+        "Storage Pouch"
+      ],
+      "stock": 38,
+      "badge": "bestseller",
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "4",
+      "name": "Premium Relaxed Trousers",
+      "slug": "premium-relaxed-trousers",
+      "category": "fashion",
+      "collection": [
+        "essentials",
+        "urban"
+      ],
+      "description": "Tailored comfort meets modern style. These relaxed trousers feature a high-rise waist with a subtle taper through the leg. The premium cotton-linen blend breathes beautifully and softens with each wash. Finished with concealed pockets and a clean waistband.",
+      "shortDescription": "Cotton-linen blend trousers with high-rise waist and tapered leg.",
+      "price": 145,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.6,
+      "reviewCount": 76,
+      "images": [
+        "/images/products/4-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Charcoal",
+          "hex": "#374151"
+        },
+        {
+          "name": "Beige",
+          "hex": "#d6d3d1"
+        }
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "60% Cotton, 40% Linen"
+        },
+        {
+          "label": "Weight",
+          "value": "Lightweight"
+        },
+        {
+          "label": "Fit",
+          "value": "Relaxed Tapered"
+        },
+        {
+          "label": "Care",
+          "value": "Machine wash cold, line dry"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy"
+        }
+      ],
+      "whatsIncluded": [
+        "Relaxed Trousers",
+        "Care Guide"
+      ],
+      "stock": 52,
+      "badge": null,
+      "featured": true,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "5",
+      "name": "Aero Wireless Headphones",
+      "slug": "aero-wireless-headphones",
+      "category": "electronics",
+      "collection": [
+        "tech",
+        "urban"
+      ],
+      "description": "Immersive sound, uncompromising design. The Aero features custom-tuned 40mm drivers delivering rich, balanced audio with deep bass and crystal-clear highs. Active noise cancellation adapts to your environment in real-time. With 30 hours of battery life and memory foam ear cushions, these are built for all-day wear.",
+      "shortDescription": "Premium wireless headphones with ANC and 30-hour battery life.",
+      "price": 299,
+      "originalPrice": 349,
+      "discount": 14,
+      "rating": 4.9,
+      "reviewCount": 412,
+      "images": [
+        "/images/products/5-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "Silver",
+          "hex": "#a8a29e"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Driver",
+          "value": "40mm Custom Tuned"
+        },
+        {
+          "label": "Frequency",
+          "value": "20Hz - 40kHz"
+        },
+        {
+          "label": "Battery",
+          "value": "30 hours (ANC on)"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Bluetooth 5.3, 3.5mm"
+        },
+        {
+          "label": "Weight",
+          "value": "250g"
+        }
+      ],
+      "whatsIncluded": [
+        "Aero Headphones",
+        "Carrying Case",
+        "USB-C Cable",
+        "3.5mm Cable",
+        "Quick Start Guide"
+      ],
+      "stock": 28,
+      "badge": "bestseller",
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "6",
+      "name": "Pulse Smartwatch",
+      "slug": "pulse-smartwatch",
+      "category": "electronics",
+      "collection": [
+        "tech",
+        "selfcare"
+      ],
+      "description": "Your most personal device. The Pulse combines elegant design with comprehensive health tracking. The always-on Retina display is protected by sapphire crystal. Track heart rate, sleep, workouts, and stress levels with clinical-grade precision. Water resistant to 50 meters with 18-hour battery life.",
+      "shortDescription": "Elegant smartwatch with comprehensive health tracking.",
+      "price": 399,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviewCount": 298,
+      "images": [
+        "/images/products/6-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#292524"
+        },
+        {
+          "name": "Starlight",
+          "hex": "#e7e5e4"
+        }
+      ],
+      "sizes": [
+        "41mm",
+        "45mm"
+      ],
+      "specifications": [
+        {
+          "label": "Display",
+          "value": "Always-On Retina LTPO OLED"
+        },
+        {
+          "label": "Processor",
+          "value": "S9 SiP with 64-bit dual-core"
+        },
+        {
+          "label": "Sensors",
+          "value": "Heart rate, Blood oxygen, ECG, Temperature"
+        },
+        {
+          "label": "Battery",
+          "value": "18 hours, 36 hours Low Power"
+        },
+        {
+          "label": "Water Resistance",
+          "value": "50 meters"
+        }
+      ],
+      "whatsIncluded": [
+        "Pulse Smartwatch",
+        "Sport Band",
+        "Magnetic Charger",
+        "Quick Start Guide"
+      ],
+      "stock": 35,
+      "badge": "new",
+      "featured": true,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "7",
+      "name": "Nova Portable Speaker",
+      "slug": "nova-portable-speaker",
+      "category": "electronics",
+      "collection": [
+        "tech",
+        "essentials"
+      ],
+      "description": "Room-filling sound in a pocket-sized package. The Nova delivers 360-degree audio with surprising bass depth thanks to its passive radiator design. The anodized aluminum body is both beautiful and durable. IP67 waterproof rating means it is ready for any adventure. 12-hour battery life.",
+      "shortDescription": "360-degree portable speaker with aluminum body and 12-hour battery.",
+      "price": 149,
+      "originalPrice": 179,
+      "discount": 17,
+      "rating": 4.8,
+      "reviewCount": 156,
+      "images": [
+        "/images/products/7-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Charcoal",
+          "hex": "#374151"
+        },
+        {
+          "name": "Copper",
+          "hex": "#b45309"
+        },
+        {
+          "name": "Sage",
+          "hex": "#6b7280"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Drivers",
+          "value": "2x 45mm full-range"
+        },
+        {
+          "label": "Power",
+          "value": "20W RMS"
+        },
+        {
+          "label": "Battery",
+          "value": "12 hours"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Bluetooth 5.2, Aux-in"
+        },
+        {
+          "label": "Protection",
+          "value": "IP67 Waterproof"
+        }
+      ],
+      "whatsIncluded": [
+        "Nova Speaker",
+        "USB-C Cable",
+        "Carabiner",
+        "User Manual"
+      ],
+      "stock": 67,
+      "badge": null,
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "8",
+      "name": "Orbit Mechanical Keyboard",
+      "slug": "orbit-mechanical-keyboard",
+      "category": "electronics",
+      "collection": [
+        "tech"
+      ],
+      "description": "Precision engineering for your fingertips. The Orbit features hot-swappable Gateron switches with a satisfying tactile bump. The CNC-machined aluminum frame provides a solid typing platform with zero flex. Per-key RGB lighting with customizable effects. USB-C connectivity with detachable cable.",
+      "shortDescription": "Hot-swappable mechanical keyboard with aluminum frame.",
+      "price": 189,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.9,
+      "reviewCount": 87,
+      "images": [
+        "/images/products/8-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Space Gray",
+          "hex": "#4b5563"
+        },
+        {
+          "name": "Silver",
+          "hex": "#d1d5db"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Switches",
+          "value": "Gateron Brown (Hot-swappable)"
+        },
+        {
+          "label": "Layout",
+          "value": "75% (84 keys)"
+        },
+        {
+          "label": "Frame",
+          "value": "CNC 6063 Aluminum"
+        },
+        {
+          "label": "Lighting",
+          "value": "Per-key RGB"
+        },
+        {
+          "label": "Connectivity",
+          "value": "USB-C, Bluetooth 5.0"
+        }
+      ],
+      "whatsIncluded": [
+        "Orbit Keyboard",
+        "USB-C Cable",
+        "Switch Puller",
+        "Keycap Puller",
+        "Dust Cover"
+      ],
+      "stock": 23,
+      "badge": "limited",
+      "featured": true,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "9",
+      "name": "Velvet Skin Serum",
+      "slug": "velvet-skin-serum",
+      "category": "beauty",
+      "collection": [
+        "selfcare",
+        "essentials"
+      ],
+      "description": "A transformative serum that delivers visible results. Formulated with 15% vitamin C, hyaluronic acid, and niacinamide, this lightweight serum brightens, hydrates, and smooths skin texture. The velvety texture absorbs instantly without residue. Dermatologist-tested and suitable for all skin types.",
+      "shortDescription": "Vitamin C serum with hyaluronic acid for brightening and hydration.",
+      "price": 68,
+      "originalPrice": 85,
+      "discount": 20,
+      "rating": 4.9,
+      "reviewCount": 534,
+      "images": [
+        "/images/products/9-1.webp"
+      ],
+      "colors": [],
+      "sizes": [
+        "30ml",
+        "50ml"
+      ],
+      "specifications": [
+        {
+          "label": "Key Ingredients",
+          "value": "15% Vitamin C, Hyaluronic Acid, Niacinamide"
+        },
+        {
+          "label": "Texture",
+          "value": "Lightweight, fast-absorbing"
+        },
+        {
+          "label": "Skin Type",
+          "value": "All skin types"
+        },
+        {
+          "label": "Cruelty-Free",
+          "value": "Yes"
+        },
+        {
+          "label": "Origin",
+          "value": "France"
+        }
+      ],
+      "whatsIncluded": [
+        "Velvet Skin Serum",
+        "Dropper Applicator",
+        "Usage Guide"
+      ],
+      "stock": 89,
+      "badge": "bestseller",
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "10",
+      "name": "Hydrating Face Cream",
+      "slug": "hydrating-face-cream",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "Deep hydration that lasts all day. This rich yet non-greasy cream combines squalane, ceramides, and botanical extracts to restore the skin barrier and lock in moisture. The whipped texture melts into skin, leaving a natural glow. Fragrance-free and ideal for sensitive skin.",
+      "shortDescription": "Rich moisturizing cream with squalane and ceramides.",
+      "price": 52,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviewCount": 312,
+      "images": [
+        "/images/products/10-1.webp"
+      ],
+      "colors": [],
+      "sizes": [
+        "50ml",
+        "100ml"
+      ],
+      "specifications": [
+        {
+          "label": "Key Ingredients",
+          "value": "Squalane, Ceramides, Panthenol"
+        },
+        {
+          "label": "Texture",
+          "value": "Whipped, rich"
+        },
+        {
+          "label": "Skin Type",
+          "value": "Dry, sensitive, normal"
+        },
+        {
+          "label": "Fragrance",
+          "value": "Fragrance-free"
+        },
+        {
+          "label": "Origin",
+          "value": "Korea"
+        }
+      ],
+      "whatsIncluded": [
+        "Hydrating Face Cream",
+        "Spatula"
+      ],
+      "stock": 74,
+      "badge": null,
+      "featured": true,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "11",
+      "name": "Botanical Cleansing Oil",
+      "slug": "botanical-cleansing-oil",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "A luxurious first step in your skincare ritual. This lightweight cleansing oil dissolves makeup, sunscreen, and impurities without stripping natural oils. The blend of jojoba, grapeseed, and camellia oils nourishes while cleansing. Rinses completely clean with no residue.",
+      "shortDescription": "Gentle cleansing oil that dissolves makeup and impurities.",
+      "price": 42,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviewCount": 198,
+      "images": [
+        "/images/products/11-1.webp"
+      ],
+      "colors": [],
+      "sizes": [
+        "150ml",
+        "250ml"
+      ],
+      "specifications": [
+        {
+          "label": "Key Ingredients",
+          "value": "Jojoba Oil, Grapeseed Oil, Camellia Oil"
+        },
+        {
+          "label": "Texture",
+          "value": "Lightweight oil"
+        },
+        {
+          "label": "Skin Type",
+          "value": "All skin types"
+        },
+        {
+          "label": "Fragrance",
+          "value": "Natural botanical"
+        },
+        {
+          "label": "Origin",
+          "value": "Japan"
+        }
+      ],
+      "whatsIncluded": [
+        "Botanical Cleansing Oil",
+        "Pump Dispenser"
+      ],
+      "stock": 56,
+      "badge": null,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "12",
+      "name": "Essential Beauty Set",
+      "slug": "essential-beauty-set",
+      "category": "beauty",
+      "collection": [
+        "selfcare",
+        "essentials"
+      ],
+      "description": "Everything you need for a complete skincare routine. This curated set includes our bestselling Velvet Skin Serum, Hydrating Face Cream, and Botanical Cleansing Oil in travel-friendly sizes. Presented in a premium gift box, it is the perfect introduction to the NOVAÉ beauty collection.",
+      "shortDescription": "Curated trio of bestselling skincare essentials.",
+      "price": 120,
+      "originalPrice": 155,
+      "discount": 23,
+      "rating": 4.9,
+      "reviewCount": 245,
+      "images": [
+        "/images/products/12-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Includes",
+          "value": "Serum (15ml), Cream (30ml), Cleanser (50ml)"
+        },
+        {
+          "label": "Packaging",
+          "value": "Premium gift box"
+        },
+        {
+          "label": "Value",
+          "value": "$155 value"
+        },
+        {
+          "label": "Cruelty-Free",
+          "value": "Yes"
+        },
+        {
+          "label": "Origin",
+          "value": "Multiple"
+        }
+      ],
+      "whatsIncluded": [
+        "Velvet Skin Serum (15ml)",
+        "Hydrating Face Cream (30ml)",
+        "Botanical Cleansing Oil (50ml)",
+        "Gift Box",
+        "Routine Guide"
+      ],
+      "stock": 42,
+      "badge": "trending",
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "13",
+      "name": "Sculpt Ceramic Lamp",
+      "slug": "sculpt-ceramic-lamp",
+      "category": "home",
+      "collection": [
+        "modern"
+      ],
+      "description": "Light as sculpture. This hand-thrown ceramic lamp features an organic, undulating silhouette that casts beautiful shadows. The matte glaze in warm neutral tones complements any interior. Fitted with a dimmable LED bulb and brass hardware details. Each piece is unique due to the handmade process.",
+      "shortDescription": "Hand-thrown ceramic lamp with organic silhouette.",
+      "price": 245,
+      "originalPrice": 295,
+      "discount": 17,
+      "rating": 4.8,
+      "reviewCount": 67,
+      "images": [
+        "/images/products/13-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#fafaf9"
+        },
+        {
+          "name": "Terracotta",
+          "hex": "#c2410c"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Hand-thrown ceramic, brass"
+        },
+        {
+          "label": "Dimensions",
+          "value": "H 45cm x W 28cm"
+        },
+        {
+          "label": "Bulb",
+          "value": "Dimmable LED E27 included"
+        },
+        {
+          "label": "Cord",
+          "value": "2m fabric-covered"
+        },
+        {
+          "label": "Origin",
+          "value": "Portugal"
+        }
+      ],
+      "whatsIncluded": [
+        "Ceramic Lamp",
+        "LED Bulb",
+        "Care Instructions"
+      ],
+      "stock": 18,
+      "badge": "limited",
+      "featured": true,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "14",
+      "name": "Minimal Aroma Diffuser",
+      "slug": "minimal-aroma-diffuser",
+      "category": "home",
+      "collection": [
+        "modern",
+        "selfcare"
+      ],
+      "description": "Elevate your space with subtle fragrance. This ultrasonic diffuser uses whisper-quiet technology to disperse essential oils for up to 10 hours. The minimalist ceramic and wood design blends seamlessly into any room. Features automatic shut-off and adjustable mist settings.",
+      "shortDescription": "Ultrasonic essential oil diffuser with 10-hour runtime.",
+      "price": 89,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviewCount": 143,
+      "images": [
+        "/images/products/14-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#f5f5f4"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#374151"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Technology",
+          "value": "Ultrasonic (2.4MHz)"
+        },
+        {
+          "label": "Capacity",
+          "value": "300ml"
+        },
+        {
+          "label": "Runtime",
+          "value": "Up to 10 hours"
+        },
+        {
+          "label": "Coverage",
+          "value": "30-40 square meters"
+        },
+        {
+          "label": "Power",
+          "value": "USB-C, 5V"
+        }
+      ],
+      "whatsIncluded": [
+        "Aroma Diffuser",
+        "USB-C Cable",
+        "User Manual"
+      ],
+      "stock": 53,
+      "badge": null,
+      "featured": true,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "15",
+      "name": "Linen Comfort Throw",
+      "slug": "linen-comfort-throw",
+      "category": "home",
+      "collection": [
+        "modern",
+        "essentials"
+      ],
+      "description": "The perfect weight for every season. Woven from 100% Belgian linen with a subtle waffle texture, this throw gets softer with every wash. The generous size is perfect for draping over a sofa or adding an extra layer to your bed. Pre-washed for immediate softness.",
+      "shortDescription": "100% Belgian linen throw with waffle texture.",
+      "price": 135,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.9,
+      "reviewCount": 189,
+      "images": [
+        "/images/products/15-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Slate",
+          "hex": "#57534e"
+        },
+        {
+          "name": "Sage",
+          "hex": "#6b7280"
+        }
+      ],
+      "sizes": [
+        "130x170cm",
+        "150x200cm"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "100% Belgian Linen"
+        },
+        {
+          "label": "Weight",
+          "value": "380gsm"
+        },
+        {
+          "label": "Texture",
+          "value": "Waffle weave"
+        },
+        {
+          "label": "Care",
+          "value": "Machine wash warm, tumble dry low"
+        },
+        {
+          "label": "Origin",
+          "value": "Belgium"
+        }
+      ],
+      "whatsIncluded": [
+        "Linen Throw",
+        "Storage Bag"
+      ],
+      "stock": 41,
+      "badge": "bestseller",
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "16",
+      "name": "Modern Desk Organizer",
+      "slug": "modern-desk-organizer",
+      "category": "home",
+      "collection": [
+        "modern",
+        "tech"
+      ],
+      "description": "Declutter with intention. This modular desk organizer system combines solid walnut bases with powder-coated steel compartments. Configure the pieces to suit your workflow. Includes sections for pens, devices, cables, and small accessories. The weighted base ensures stability.",
+      "shortDescription": "Modular walnut and steel desk organizer system.",
+      "price": 95,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.6,
+      "reviewCount": 98,
+      "images": [
+        "/images/products/16-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Walnut/Black",
+          "hex": "#451a03"
+        },
+        {
+          "name": "Walnut/White",
+          "hex": "#f5f5f4"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Solid walnut, powder-coated steel"
+        },
+        {
+          "label": "Dimensions",
+          "value": "Base: 30x15cm, Height: 12cm"
+        },
+        {
+          "label": "Weight",
+          "value": "1.2kg"
+        },
+        {
+          "label": "Modular",
+          "value": "5 configurable pieces"
+        },
+        {
+          "label": "Origin",
+          "value": "USA"
+        }
+      ],
+      "whatsIncluded": [
+        "Desk Organizer Base",
+        "5 Modular Compartments",
+        "Cable Management Clips"
+      ],
+      "stock": 34,
+      "badge": null,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "17",
+      "name": "Signature Leather Wallet",
+      "slug": "signature-leather-wallet",
+      "category": "accessories",
+      "collection": [
+        "essentials",
+        "urban"
+      ],
+      "description": "A wallet that improves with age. Crafted from full-grain vegetable-tanned leather, this minimalist bifold develops a unique patina over time. Features 6 card slots, 2 hidden pockets, and a full-length bill compartment. The slim profile fits comfortably in any pocket.",
+      "shortDescription": "Full-grain vegetable-tanned leather bifold wallet.",
+      "price": 85,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviewCount": 267,
+      "images": [
+        "/images/products/17-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Cognac",
+          "hex": "#92400e"
+        },
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1e3a5f"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Full-grain vegetable-tanned leather"
+        },
+        {
+          "label": "Dimensions",
+          "value": "11x9cm (closed)"
+        },
+        {
+          "label": "Capacity",
+          "value": "6 cards, bills, 2 hidden pockets"
+        },
+        {
+          "label": "Closure",
+          "value": "Bifold"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy"
+        }
+      ],
+      "whatsIncluded": [
+        "Leather Wallet",
+        "Dust Bag",
+        "Care Guide"
+      ],
+      "stock": 78,
+      "badge": "bestseller",
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "18",
+      "name": "Minimal Crossbody Bag",
+      "slug": "minimal-crossbody-bag",
+      "category": "accessories",
+      "collection": [
+        "urban",
+        "travel"
+      ],
+      "description": "Effortless style, hands-free convenience. This crossbody bag is cut from premium pebbled leather with a minimalist flap closure and adjustable strap. The interior features a padded tablet sleeve and organizational pockets. Perfect for city days and travel alike.",
+      "shortDescription": "Premium pebbled leather crossbody with tablet sleeve.",
+      "price": 195,
+      "originalPrice": 245,
+      "discount": 20,
+      "rating": 4.7,
+      "reviewCount": 134,
+      "images": [
+        "/images/products/18-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "Tan",
+          "hex": "#a16207"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "#7f1d1d"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Premium pebbled leather"
+        },
+        {
+          "label": "Dimensions",
+          "value": "28x22x8cm"
+        },
+        {
+          "label": "Strap",
+          "value": "Adjustable 80-140cm"
+        },
+        {
+          "label": "Interior",
+          "value": "Tablet sleeve, 3 pockets"
+        },
+        {
+          "label": "Origin",
+          "value": "Spain"
+        }
+      ],
+      "whatsIncluded": [
+        "Crossbody Bag",
+        "Adjustable Strap",
+        "Dust Bag"
+      ],
+      "stock": 29,
+      "badge": "sale",
+      "featured": true,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "19",
+      "name": "Classic Steel Watch",
+      "slug": "classic-steel-watch",
+      "category": "accessories",
+      "collection": [
+        "essentials"
+      ],
+      "description": "Timeless design meets modern precision. This automatic watch features a sapphire crystal, exhibition caseback, and Swiss-made movement. The 316L stainless steel case and bracelet are finished with a combination of brushed and polished surfaces. Water resistant to 100 meters.",
+      "shortDescription": "Swiss automatic watch with sapphire crystal.",
+      "price": 495,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.9,
+      "reviewCount": 78,
+      "images": [
+        "/images/products/19-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "#d1d5db"
+        },
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        }
+      ],
+      "sizes": [
+        "38mm",
+        "42mm"
+      ],
+      "specifications": [
+        {
+          "label": "Movement",
+          "value": "Swiss automatic ETA 2824"
+        },
+        {
+          "label": "Crystal",
+          "value": "Sapphire with AR coating"
+        },
+        {
+          "label": "Case",
+          "value": "316L Stainless Steel"
+        },
+        {
+          "label": "Water Resistance",
+          "value": "100m (10 ATM)"
+        },
+        {
+          "label": "Power Reserve",
+          "value": "38 hours"
+        }
+      ],
+      "whatsIncluded": [
+        "Steel Watch",
+        "Steel Bracelet",
+        "Leather Strap",
+        "Watch Box",
+        "Warranty Card"
+      ],
+      "stock": 15,
+      "badge": "limited",
+      "featured": true,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "20",
+      "name": "Everyday Sunglasses",
+      "slug": "everyday-sunglasses",
+      "category": "accessories",
+      "collection": [
+        "essentials",
+        "urban"
+      ],
+      "description": "Classic frames elevated. These sunglasses feature hand-polished acetate frames with premium CR-39 lenses offering full UV400 protection. The timeless silhouette suits every face shape. Hinges are reinforced with stainless steel for durability. Includes a leather case and cleaning cloth.",
+      "shortDescription": "Hand-polished acetate sunglasses with UV400 protection.",
+      "price": 145,
+      "originalPrice": 175,
+      "discount": 17,
+      "rating": 4.7,
+      "reviewCount": 198,
+      "images": [
+        "/images/products/20-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Tortoise",
+          "hex": "#78350f"
+        },
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "Crystal",
+          "hex": "#e7e5e4"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Frame",
+          "value": "Hand-polished acetate"
+        },
+        {
+          "label": "Lenses",
+          "value": "CR-39, UV400"
+        },
+        {
+          "label": "Hinges",
+          "value": "Stainless steel reinforced"
+        },
+        {
+          "label": "Measurements",
+          "value": "52-21-145mm"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy"
+        }
+      ],
+      "whatsIncluded": [
+        "Sunglasses",
+        "Leather Case",
+        "Cleaning Cloth",
+        "Box"
+      ],
+      "stock": 44,
+      "badge": null,
+      "featured": true,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "21",
+      "name": "Elegant Silk Dress",
+      "slug": "elegant-silk-dress",
+      "category": "fashion",
+      "collection": [
+        "essentials"
+      ],
+      "description": "Effortless sophistication. This midi dress is cut from fluid silk crepe with a subtle sheen. The bias-cut silhouette skims the body beautifully, while the cowl neckline adds understated elegance. Adjustable spaghetti straps and a hidden side zip ensure the perfect fit.",
+      "shortDescription": "Silk crepe midi dress with bias-cut silhouette.",
+      "price": 295,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviewCount": 56,
+      "images": [
+        "/images/products/21-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Champagne",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Midnight",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "Rose",
+          "hex": "#fecdd3"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "100% Silk Crepe"
+        },
+        {
+          "label": "Length",
+          "value": "Midi (120cm)"
+        },
+        {
+          "label": "Fit",
+          "value": "Bias-cut, relaxed"
+        },
+        {
+          "label": "Care",
+          "value": "Dry clean only"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy"
+        }
+      ],
+      "whatsIncluded": [
+        "Silk Dress",
+        "Garment Bag"
+      ],
+      "stock": 22,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "22",
+      "name": "Structured Wool Blazer",
+      "slug": "structured-wool-blazer",
+      "category": "fashion",
+      "collection": [
+        "urban",
+        "essentials"
+      ],
+      "description": "Power dressing, refined. This single-breasted blazer is tailored from Italian wool with a hint of stretch for comfort. The structured shoulders and nipped waist create a commanding silhouette. Fully lined with signature NOVAÉ jacquard. Perfect for boardrooms and beyond.",
+      "shortDescription": "Italian wool blazer with structured silhouette.",
+      "price": 395,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.9,
+      "reviewCount": 43,
+      "images": [
+        "/images/products/22-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Charcoal",
+          "hex": "#374151"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1e3a5f"
+        },
+        {
+          "name": "Camel",
+          "hex": "#92400e"
+        }
+      ],
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "98% Wool, 2% Elastane"
+        },
+        {
+          "label": "Lining",
+          "value": "100% Viscose"
+        },
+        {
+          "label": "Fit",
+          "value": "Structured, tailored"
+        },
+        {
+          "label": "Care",
+          "value": "Dry clean only"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy"
+        }
+      ],
+      "whatsIncluded": [
+        "Wool Blazer",
+        "Garment Bag",
+        "Care Guide"
+      ],
+      "stock": 19,
+      "badge": "limited",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "23",
+      "name": "Compact Digital Camera",
+      "slug": "compact-digital-camera",
+      "category": "electronics",
+      "collection": [
+        "tech",
+        "travel"
+      ],
+      "description": "Professional quality in your pocket. This compact camera features a 24MP full-frame sensor, fast hybrid autofocus, and 4K video recording. The magnesium alloy body is weather-sealed and weighs just 400g. Built-in Wi-Fi and Bluetooth for instant sharing. The perfect travel companion.",
+      "shortDescription": "24MP full-frame compact camera with 4K video.",
+      "price": 899,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviewCount": 112,
+      "images": [
+        "/images/products/23-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "Silver",
+          "hex": "#d1d5db"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Sensor",
+          "value": "24MP Full-Frame CMOS"
+        },
+        {
+          "label": "Lens",
+          "value": "35mm f/2 fixed"
+        },
+        {
+          "label": "Video",
+          "value": "4K 30p, 1080p 120p"
+        },
+        {
+          "label": "Weight",
+          "value": "400g"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Wi-Fi, Bluetooth, USB-C"
+        }
+      ],
+      "whatsIncluded": [
+        "Camera Body",
+        "Battery",
+        "Charger",
+        "Strap",
+        "User Manual"
+      ],
+      "stock": 12,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "24",
+      "name": "Artisan Ceramic Vase",
+      "slug": "artisan-ceramic-vase",
+      "category": "home",
+      "collection": [
+        "modern"
+      ],
+      "description": "A statement piece for any shelf. This sculptural vase is hand-thrown and finished with a reactive glaze that creates unique patterns on each piece. The organic form and muted earth tones bring warmth to minimalist interiors. Watertight and suitable for fresh or dried arrangements.",
+      "shortDescription": "Hand-thrown ceramic vase with reactive glaze.",
+      "price": 78,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.6,
+      "reviewCount": 89,
+      "images": [
+        "/images/products/24-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Sand",
+          "hex": "#d6d3d1"
+        },
+        {
+          "name": "Sage",
+          "hex": "#6b7280"
+        },
+        {
+          "name": "Rust",
+          "hex": "#9a3412"
+        }
+      ],
+      "sizes": [
+        "Small (20cm)",
+        "Large (35cm)"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Stoneware ceramic"
+        },
+        {
+          "label": "Finish",
+          "value": "Reactive glaze"
+        },
+        {
+          "label": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "label": "Origin",
+          "value": "Portugal"
+        }
+      ],
+      "whatsIncluded": [
+        "Ceramic Vase",
+        "Care Card"
+      ],
+      "stock": 31,
+      "badge": null,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "25",
+      "name": "Scented Soy Candle",
+      "slug": "scented-soy-candle",
+      "category": "home",
+      "collection": [
+        "modern",
+        "selfcare"
+      ],
+      "description": "Transform your space with scent. Hand-poured in small batches using 100% natural soy wax and premium fragrance oils. The wooden wick creates a gentle crackling sound and clean burn. Housed in a reusable concrete vessel. Burn time: 60 hours.",
+      "shortDescription": "Hand-poured soy candle with wooden wick in concrete vessel.",
+      "price": 48,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviewCount": 234,
+      "images": [
+        "/images/products/25-1.webp"
+      ],
+      "colors": [],
+      "sizes": [
+        "200g"
+      ],
+      "specifications": [
+        {
+          "label": "Wax",
+          "value": "100% Natural Soy"
+        },
+        {
+          "label": "Wick",
+          "value": "FSC-certified wood"
+        },
+        {
+          "label": "Burn Time",
+          "value": "60 hours"
+        },
+        {
+          "label": "Vessel",
+          "value": "Reusable concrete"
+        },
+        {
+          "label": "Origin",
+          "value": "USA"
+        }
+      ],
+      "whatsIncluded": [
+        "Soy Candle",
+        "Lid",
+        "Care Instructions"
+      ],
+      "stock": 67,
+      "badge": "bestseller",
+      "featured": false,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "26",
+      "name": "Minimal Wall Clock",
+      "slug": "minimal-wall-clock",
+      "category": "home",
+      "collection": [
+        "modern"
+      ],
+      "description": "Time, beautifully displayed. This wall clock features a clean dial with subtle indices and precision quartz movement. The solid wood case and domed glass lens create a refined presence. Silent sweep movement ensures no ticking noise. A timeless addition to any room.",
+      "shortDescription": "Solid wood wall clock with silent sweep movement.",
+      "price": 125,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviewCount": 76,
+      "images": [
+        "/images/products/26-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Oak",
+          "hex": "#92400e"
+        },
+        {
+          "name": "Walnut",
+          "hex": "#451a03"
+        },
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        }
+      ],
+      "sizes": [
+        "30cm",
+        "40cm"
+      ],
+      "specifications": [
+        {
+          "label": "Case",
+          "value": "Solid wood"
+        },
+        {
+          "label": "Lens",
+          "value": "Domed mineral glass"
+        },
+        {
+          "label": "Movement",
+          "value": "Silent sweep quartz"
+        },
+        {
+          "label": "Power",
+          "value": "1x AA battery (included)"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany"
+        }
+      ],
+      "whatsIncluded": [
+        "Wall Clock",
+        "Battery",
+        "Hanging Hardware",
+        "Instructions"
+      ],
+      "stock": 28,
+      "badge": null,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "27",
+      "name": "Leather Belt",
+      "slug": "leather-belt",
+      "category": "accessories",
+      "collection": [
+        "essentials"
+      ],
+      "description": "The foundation of every outfit. This belt is crafted from full-grain Italian leather with a solid brass buckle. The 3.5cm width works with both casual and formal trousers. Hand-stitched and edge-burnished for a refined finish. Available in classic lengths.",
+      "shortDescription": "Full-grain Italian leather belt with brass buckle.",
+      "price": 75,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.6,
+      "reviewCount": 145,
+      "images": [
+        "/images/products/27-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "Brown",
+          "hex": "#78350f"
+        },
+        {
+          "name": "Tan",
+          "hex": "#a16207"
+        }
+      ],
+      "sizes": [
+        "80cm",
+        "85cm",
+        "90cm",
+        "95cm",
+        "100cm",
+        "105cm"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Full-grain Italian leather"
+        },
+        {
+          "label": "Buckle",
+          "value": "Solid brass"
+        },
+        {
+          "label": "Width",
+          "value": "3.5cm"
+        },
+        {
+          "label": "Construction",
+          "value": "Hand-stitched, edge-burnished"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy"
+        }
+      ],
+      "whatsIncluded": [
+        "Leather Belt",
+        "Dust Bag"
+      ],
+      "stock": 52,
+      "badge": null,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "28",
+      "name": "Cashmere Scarf",
+      "slug": "cashmere-scarf",
+      "category": "accessories",
+      "collection": [
+        "essentials"
+      ],
+      "description": "Luxurious warmth for the coldest days. Woven from Grade-A Mongolian cashmere, this scarf is incredibly soft and lightweight yet remarkably warm. The generous dimensions allow for versatile styling. Finished with hand-rolled edges. A lifetime investment in comfort.",
+      "shortDescription": "Grade-A Mongolian cashmere scarf with hand-rolled edges.",
+      "price": 195,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.9,
+      "reviewCount": 89,
+      "images": [
+        "/images/products/28-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#92400e"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#374151"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1e3a5f"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#fafaf9"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "100% Grade-A Mongolian Cashmere"
+        },
+        {
+          "label": "Dimensions",
+          "value": "200x70cm"
+        },
+        {
+          "label": "Weight",
+          "value": "Lightweight"
+        },
+        {
+          "label": "Finish",
+          "value": "Hand-rolled edges"
+        },
+        {
+          "label": "Origin",
+          "value": "Mongolia"
+        }
+      ],
+      "whatsIncluded": [
+        "Cashmere Scarf",
+        "Gift Box",
+        "Care Guide"
+      ],
+      "stock": 33,
+      "badge": "bestseller",
+      "featured": false,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "29",
+      "name": "Premium Yoga Mat",
+      "slug": "premium-yoga-mat",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "Find your foundation. This yoga mat features a natural rubber base with a luxurious polyurethane top layer that provides exceptional grip, even when wet. The 5mm cushioning protects joints while maintaining stability for balance poses. Includes a carrying strap.",
+      "shortDescription": "Natural rubber yoga mat with superior grip and 5mm cushioning.",
+      "price": 95,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviewCount": 312,
+      "images": [
+        "/images/products/29-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Charcoal",
+          "hex": "#374151"
+        },
+        {
+          "name": "Sage",
+          "hex": "#6b7280"
+        },
+        {
+          "name": "Rose",
+          "hex": "#fecdd3"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Natural rubber, polyurethane"
+        },
+        {
+          "label": "Thickness",
+          "value": "5mm"
+        },
+        {
+          "label": "Dimensions",
+          "value": "183x68cm"
+        },
+        {
+          "label": "Weight",
+          "value": "2.5kg"
+        },
+        {
+          "label": "Care",
+          "value": "Wipe clean with damp cloth"
+        }
+      ],
+      "whatsIncluded": [
+        "Yoga Mat",
+        "Carrying Strap",
+        "Care Guide"
+      ],
+      "stock": 48,
+      "badge": "bestseller",
+      "featured": false,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "30",
+      "name": "Insulated Water Bottle",
+      "slug": "insulated-water-bottle",
+      "category": "fitness",
+      "collection": [
+        "essentials",
+        "travel"
+      ],
+      "description": "Hydration, elevated. This double-wall vacuum-insulated bottle keeps drinks cold for 24 hours or hot for 12. The powder-coated exterior provides a secure grip and resists scratches. The wide mouth accommodates ice cubes and makes cleaning easy. Leak-proof and BPA-free.",
+      "shortDescription": "Double-wall vacuum insulated bottle, 24h cold / 12h hot.",
+      "price": 42,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviewCount": 456,
+      "images": [
+        "/images/products/30-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "White",
+          "hex": "#f5f5f4"
+        },
+        {
+          "name": "Sage",
+          "hex": "#6b7280"
+        }
+      ],
+      "sizes": [
+        "500ml",
+        "750ml",
+        "1L"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "18/8 Stainless Steel"
+        },
+        {
+          "label": "Insulation",
+          "value": "Double-wall vacuum"
+        },
+        {
+          "label": "Cold",
+          "value": "24 hours"
+        },
+        {
+          "label": "Hot",
+          "value": "12 hours"
+        },
+        {
+          "label": "BPA-Free",
+          "value": "Yes"
+        }
+      ],
+      "whatsIncluded": [
+        "Water Bottle",
+        "Leak-proof Cap",
+        "Care Guide"
+      ],
+      "stock": 89,
+      "badge": null,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "31",
+      "name": "Resistance Bands Set",
+      "slug": "resistance-bands-set",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "Strength training anywhere. This set includes 5 resistance bands with varying levels from light to extra-heavy. Made from premium natural latex with reinforced seams for durability. The fabric-covered design prevents rolling and pinching. Includes door anchor, handles, and ankle straps.",
+      "shortDescription": "5-piece resistance band set with door anchor and accessories.",
+      "price": 38,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.6,
+      "reviewCount": 178,
+      "images": [
+        "/images/products/31-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Natural latex, fabric cover"
+        },
+        {
+          "label": "Resistance",
+          "value": "5-50kg (5 levels)"
+        },
+        {
+          "label": "Length",
+          "value": "120cm each"
+        },
+        {
+          "label": "Accessories",
+          "value": "Door anchor, handles, ankle straps"
+        },
+        {
+          "label": "Bag",
+          "value": "Mesh carry bag included"
+        }
+      ],
+      "whatsIncluded": [
+        "5 Resistance Bands",
+        "Door Anchor",
+        "2 Handles",
+        "2 Ankle Straps",
+        "Carry Bag",
+        "Exercise Guide"
+      ],
+      "stock": 64,
+      "badge": null,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "32",
+      "name": "Travel Backpack",
+      "slug": "travel-backpack",
+      "category": "travel",
+      "collection": [
+        "travel",
+        "urban"
+      ],
+      "description": "Designed for the modern traveler. This backpack features a water-resistant waxed canvas exterior with full-grain leather accents. The clamshell opening provides full access to the 25L main compartment. Padded laptop sleeve fits up to 16 inches. Hidden security pockets and luggage pass-through.",
+      "shortDescription": "25L waxed canvas travel backpack with laptop sleeve.",
+      "price": 185,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviewCount": 234,
+      "images": [
+        "/images/products/32-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Olive",
+          "hex": "#57534e"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1e3a5f"
+        },
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Waxed canvas, leather"
+        },
+        {
+          "label": "Capacity",
+          "value": "25L"
+        },
+        {
+          "label": "Laptop",
+          "value": "Up to 16 inches"
+        },
+        {
+          "label": "Weight",
+          "value": "1.2kg"
+        },
+        {
+          "label": "Water Resistance",
+          "value": "Water-resistant"
+        }
+      ],
+      "whatsIncluded": [
+        "Travel Backpack",
+        "Rain Cover",
+        "Luggage Tag"
+      ],
+      "stock": 37,
+      "badge": "bestseller",
+      "featured": false,
+      "bestseller": true,
+      "newArrival": false
+    },
+    {
+      "id": "33",
+      "name": "Travel Toiletry Kit",
+      "slug": "travel-toiletry-kit",
+      "category": "travel",
+      "collection": [
+        "travel",
+        "essentials"
+      ],
+      "description": "Organized elegance on the go. This premium toiletry kit is crafted from water-resistant nylon with leather trim. The hanging design with multiple compartments keeps everything accessible. Includes a removable TSA-compliant clear pouch and waterproof compartment for wet items.",
+      "shortDescription": "Hanging toiletry kit with TSA-compliant clear pouch.",
+      "price": 65,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviewCount": 156,
+      "images": [
+        "/images/products/33-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1e3a5f"
+        },
+        {
+          "name": "Olive",
+          "hex": "#57534e"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Water-resistant nylon, leather"
+        },
+        {
+          "label": "Dimensions",
+          "value": "26x18x10cm"
+        },
+        {
+          "label": "Compartments",
+          "value": "4 main, 2 zippered, 1 clear"
+        },
+        {
+          "label": "Hanging Hook",
+          "value": "Yes, 360-degree swivel"
+        },
+        {
+          "label": "Origin",
+          "value": "Vietnam"
+        }
+      ],
+      "whatsIncluded": [
+        "Toiletry Kit",
+        "TSA Clear Pouch",
+        "Care Guide"
+      ],
+      "stock": 43,
+      "badge": null,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "34",
+      "name": "Leather Passport Holder",
+      "slug": "leather-passport-holder",
+      "category": "travel",
+      "collection": [
+        "travel",
+        "essentials"
+      ],
+      "description": "Travel with distinction. This passport holder is crafted from full-grain leather that develops character with every journey. Features slots for passport, boarding pass, and 4 cards. RFID-blocking technology protects your information. The slim profile fits comfortably in any pocket.",
+      "shortDescription": "Full-grain leather passport holder with RFID protection.",
+      "price": 58,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviewCount": 198,
+      "images": [
+        "/images/products/34-1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Cognac",
+          "hex": "#92400e"
+        },
+        {
+          "name": "Black",
+          "hex": "#1c1917"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1e3a5f"
+        }
+      ],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Full-grain leather"
+        },
+        {
+          "label": "RFID",
+          "value": "Yes, blocking technology"
+        },
+        {
+          "label": "Capacity",
+          "value": "Passport, boarding pass, 4 cards"
+        },
+        {
+          "label": "Dimensions",
+          "value": "14x10cm"
+        },
+        {
+          "label": "Origin",
+          "value": "Italy"
+        }
+      ],
+      "whatsIncluded": [
+        "Passport Holder",
+        "Gift Box"
+      ],
+      "stock": 56,
+      "badge": null,
+      "featured": false,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "35",
+      "name": "Signature Eau de Parfum",
+      "slug": "signature-eau-de-parfum",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "Your signature scent. This sophisticated fragrance opens with bright bergamot and black pepper, revealing a heart of iris and violet, before settling into a warm base of sandalwood, vetiver, and amber. Long-lasting with moderate sillage. Presented in a hand-finished glass bottle.",
+      "shortDescription": "Sophisticated fragrance with bergamot, iris, and sandalwood notes.",
+      "price": 125,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 4.9,
+      "reviewCount": 87,
+      "images": [
+        "/images/products/35-1.webp"
+      ],
+      "colors": [],
+      "sizes": [
+        "50ml",
+        "100ml"
+      ],
+      "specifications": [
+        {
+          "label": "Type",
+          "value": "Eau de Parfum"
+        },
+        {
+          "label": "Concentration",
+          "value": "15%"
+        },
+        {
+          "label": "Top Notes",
+          "value": "Bergamot, Black Pepper"
+        },
+        {
+          "label": "Heart Notes",
+          "value": "Iris, Violet"
+        },
+        {
+          "label": "Base Notes",
+          "value": "Sandalwood, Vetiver, Amber"
+        }
+      ],
+      "whatsIncluded": [
+        "Eau de Parfum",
+        "Presentation Box",
+        "Sample Vial"
+      ],
+      "stock": 29,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "36",
+      "name": "Matte Lipstick Set",
+      "slug": "matte-lipstick-set",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "Bold color, comfortable wear. This set of 3 matte lipsticks delivers intense pigment with a weightless, velvety finish. The nourishing formula contains shea butter and vitamin E to prevent dryness. Long-wearing and transfer-resistant for up to 8 hours.",
+      "shortDescription": "Set of 3 long-wearing matte lipsticks with nourishing formula.",
+      "price": 68,
+      "originalPrice": 85,
+      "discount": 20,
+      "rating": 4.7,
+      "reviewCount": 245,
+      "images": [
+        "/images/products/36-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Finish",
+          "value": "Matte"
+        },
+        {
+          "label": "Wear",
+          "value": "Up to 8 hours"
+        },
+        {
+          "label": "Formula",
+          "value": "Shea butter, Vitamin E"
+        },
+        {
+          "label": "Shades",
+          "value": "3 curated neutrals"
+        },
+        {
+          "label": "Cruelty-Free",
+          "value": "Yes"
+        }
+      ],
+      "whatsIncluded": [
+        "3 Matte Lipsticks",
+        "Gift Box",
+        "Lip Liner"
+      ],
+      "stock": 38,
+      "badge": "sale",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": false
+    },
+    {
+      "id": "nova-83",
+      "name": "Blue & Black Check Shirt",
+      "slug": "blue-black-check-shirt",
+      "category": "fashion",
+      "collection": [
+        "urban",
+        "essentials"
+      ],
+      "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+      "shortDescription": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern.",
+      "price": 29.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-83-1.webp",
+        "/images/products/nova-83-2.webp",
+        "/images/products/nova-83-3.webp",
+        "/images/products/nova-83-4.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Fashion Trends"
+        },
+        {
+          "label": "SKU",
+          "value": "MEN-FAS-BLU-083"
+        }
+      ],
+      "whatsIncluded": [
+        "Blue & Black Check Shirt"
+      ],
+      "stock": 38,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-85",
+      "name": "Man Plaid Shirt",
+      "slug": "man-plaid-shirt",
+      "category": "fashion",
+      "collection": [
+        "urban",
+        "essentials"
+      ],
+      "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+      "shortDescription": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern.",
+      "price": 34.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-85-1.webp",
+        "/images/products/nova-85-2.webp",
+        "/images/products/nova-85-3.webp",
+        "/images/products/nova-85-4.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Classic Wear"
+        },
+        {
+          "label": "SKU",
+          "value": "MEN-CLA-PLA-085"
+        }
+      ],
+      "whatsIncluded": [
+        "Man Plaid Shirt"
+      ],
+      "stock": 82,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-86",
+      "name": "Man Short Sleeve Shirt",
+      "slug": "man-short-sleeve-shirt",
+      "category": "fashion",
+      "collection": [
+        "urban",
+        "essentials"
+      ],
+      "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+      "shortDescription": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days.",
+      "price": 19.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-86-1.webp",
+        "/images/products/nova-86-2.webp",
+        "/images/products/nova-86-3.webp",
+        "/images/products/nova-86-4.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Casual Comfort"
+        },
+        {
+          "label": "SKU",
+          "value": "MEN-CAS-SHO-086"
+        }
+      ],
+      "whatsIncluded": [
+        "Man Short Sleeve Shirt"
+      ],
+      "stock": 2,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-87",
+      "name": "Men Check Shirt",
+      "slug": "men-check-shirt",
+      "category": "fashion",
+      "collection": [
+        "urban",
+        "essentials"
+      ],
+      "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
+      "shortDescription": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern.",
+      "price": 27.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-87-1.webp",
+        "/images/products/nova-87-2.webp",
+        "/images/products/nova-87-3.webp",
+        "/images/products/nova-87-4.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Urban Chic"
+        },
+        {
+          "label": "SKU",
+          "value": "MEN-URB-CHE-087"
+        }
+      ],
+      "whatsIncluded": [
+        "Men Check Shirt"
+      ],
+      "stock": 95,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-163",
+      "name": "Girl Summer Dress",
+      "slug": "girl-summer-dress",
+      "category": "fashion",
+      "collection": [
+        "urban",
+        "essentials"
+      ],
+      "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+      "shortDescription": "The Girl Summer Dress is a cute and breezy dress designed for warm weather.",
+      "price": 19.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-163-1.webp",
+        "/images/products/nova-163-2.webp",
+        "/images/products/nova-163-3.webp",
+        "/images/products/nova-163-4.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "TOP-BRD-GIR-163"
+        }
+      ],
+      "whatsIncluded": [
+        "Girl Summer Dress"
+      ],
+      "stock": 43,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-166",
+      "name": "Tartan Dress",
+      "slug": "tartan-dress",
+      "category": "fashion",
+      "collection": [
+        "urban",
+        "essentials"
+      ],
+      "description": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe. Perfect for fall and winter, it adds a hint of traditional charm.",
+      "shortDescription": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe.",
+      "price": 39.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-166-1.webp",
+        "/images/products/nova-166-2.webp",
+        "/images/products/nova-166-3.webp",
+        "/images/products/nova-166-4.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "TOP-BRD-TAR-166"
+        }
+      ],
+      "whatsIncluded": [
+        "Tartan Dress"
+      ],
+      "stock": 73,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-78",
+      "name": "Apple MacBook Pro 14 Inch Space Grey",
+      "slug": "apple-macbook-pro-14-inch-space-grey",
+      "category": "electronics",
+      "collection": [
+        "tech"
+      ],
+      "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+      "shortDescription": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display..",
+      "price": 1999.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-78-1.webp",
+        "/images/products/nova-78-2.webp",
+        "/images/products/nova-78-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Apple"
+        },
+        {
+          "label": "SKU",
+          "value": "LAP-APP-APP-078"
+        }
+      ],
+      "whatsIncluded": [
+        "Apple MacBook Pro 14 Inch Space Grey"
+      ],
+      "stock": 24,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-79",
+      "name": "Asus Zenbook Pro Dual Screen Laptop",
+      "slug": "asus-zenbook-pro-dual-screen-laptop",
+      "category": "electronics",
+      "collection": [
+        "tech"
+      ],
+      "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+      "shortDescription": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals..",
+      "price": 1799.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-79-1.webp",
+        "/images/products/nova-79-2.webp",
+        "/images/products/nova-79-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Asus"
+        },
+        {
+          "label": "SKU",
+          "value": "LAP-ASU-ASU-079"
+        }
+      ],
+      "whatsIncluded": [
+        "Asus Zenbook Pro Dual Screen Laptop"
+      ],
+      "stock": 45,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-80",
+      "name": "Huawei Matebook X Pro",
+      "slug": "huawei-matebook-x-pro",
+      "category": "electronics",
+      "collection": [
+        "tech"
+      ],
+      "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+      "shortDescription": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go..",
+      "price": 1399.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-80-1.webp",
+        "/images/products/nova-80-2.webp",
+        "/images/products/nova-80-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Huawei"
+        },
+        {
+          "label": "SKU",
+          "value": "LAP-HUA-HUA-080"
+        }
+      ],
+      "whatsIncluded": [
+        "Huawei Matebook X Pro"
+      ],
+      "stock": 75,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-81",
+      "name": "Lenovo Yoga 920",
+      "slug": "lenovo-yoga-920",
+      "category": "electronics",
+      "collection": [
+        "tech"
+      ],
+      "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+      "shortDescription": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability..",
+      "price": 1099.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-81-1.webp",
+        "/images/products/nova-81-2.webp",
+        "/images/products/nova-81-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Lenovo"
+        },
+        {
+          "label": "SKU",
+          "value": "LAP-LEN-LEN-081"
+        }
+      ],
+      "whatsIncluded": [
+        "Lenovo Yoga 920"
+      ],
+      "stock": 40,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-82",
+      "name": "New DELL XPS 13 9300 Laptop",
+      "slug": "new-dell-xps-13-9300-laptop",
+      "category": "electronics",
+      "collection": [
+        "tech"
+      ],
+      "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+      "shortDescription": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks..",
+      "price": 1499.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-82-1.webp",
+        "/images/products/nova-82-2.webp",
+        "/images/products/nova-82-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Dell"
+        },
+        {
+          "label": "SKU",
+          "value": "LAP-DEL-DEL-082"
+        }
+      ],
+      "whatsIncluded": [
+        "New DELL XPS 13 9300 Laptop"
+      ],
+      "stock": 74,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-159",
+      "name": "iPad Mini 2021 Starlight",
+      "slug": "ipad-mini-2021-starlight",
+      "category": "electronics",
+      "collection": [
+        "tech"
+      ],
+      "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+      "shortDescription": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple.",
+      "price": 499.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-159-1.webp",
+        "/images/products/nova-159-2.webp",
+        "/images/products/nova-159-3.webp",
+        "/images/products/nova-159-4.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Apple"
+        },
+        {
+          "label": "SKU",
+          "value": "TAB-APP-IPA-159"
+        }
+      ],
+      "whatsIncluded": [
+        "iPad Mini 2021 Starlight"
+      ],
+      "stock": 47,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-160",
+      "name": "Samsung Galaxy Tab S8 Plus Grey",
+      "slug": "samsung-galaxy-tab-s8-plus-grey",
+      "category": "electronics",
+      "collection": [
+        "tech"
+      ],
+      "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+      "shortDescription": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung.",
+      "price": 599.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-160-1.webp",
+        "/images/products/nova-160-2.webp",
+        "/images/products/nova-160-3.webp",
+        "/images/products/nova-160-4.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Samsung"
+        },
+        {
+          "label": "SKU",
+          "value": "TAB-SAM-SAM-160"
+        }
+      ],
+      "whatsIncluded": [
+        "Samsung Galaxy Tab S8 Plus Grey"
+      ],
+      "stock": 62,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-1",
+      "name": "Essence Mascara Lash Princess",
+      "slug": "essence-mascara-lash-princess",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "shortDescription": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects.",
+      "price": 9.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-1-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Essence"
+        },
+        {
+          "label": "SKU",
+          "value": "BEA-ESS-ESS-001"
+        }
+      ],
+      "whatsIncluded": [
+        "Essence Mascara Lash Princess"
+      ],
+      "stock": 99,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-2",
+      "name": "Eyeshadow Palette with Mirror",
+      "slug": "eyeshadow-palette-with-mirror",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+      "shortDescription": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks.",
+      "price": 19.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-2-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Glamour Beauty"
+        },
+        {
+          "label": "SKU",
+          "value": "BEA-GLA-EYE-002"
+        }
+      ],
+      "whatsIncluded": [
+        "Eyeshadow Palette with Mirror"
+      ],
+      "stock": 34,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-3",
+      "name": "Powder Canister",
+      "slug": "powder-canister",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+      "shortDescription": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine.",
+      "price": 14.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-3-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Velvet Touch"
+        },
+        {
+          "label": "SKU",
+          "value": "BEA-VEL-POW-003"
+        }
+      ],
+      "whatsIncluded": [
+        "Powder Canister"
+      ],
+      "stock": 89,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-4",
+      "name": "Red Lipstick",
+      "slug": "red-lipstick",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+      "shortDescription": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips.",
+      "price": 12.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-4-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Chic Cosmetics"
+        },
+        {
+          "label": "SKU",
+          "value": "BEA-CHI-LIP-004"
+        }
+      ],
+      "whatsIncluded": [
+        "Red Lipstick"
+      ],
+      "stock": 91,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-5",
+      "name": "Red Nail Polish",
+      "slug": "red-nail-polish",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+      "shortDescription": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails.",
+      "price": 8.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-5-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Nail Couture"
+        },
+        {
+          "label": "SKU",
+          "value": "BEA-NAI-NAI-005"
+        }
+      ],
+      "whatsIncluded": [
+        "Red Nail Polish"
+      ],
+      "stock": 79,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-119",
+      "name": "Olay Ultra Moisture Shea Butter Body Wash",
+      "slug": "olay-ultra-moisture-shea-butter-body-wash",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+      "shortDescription": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter.",
+      "price": 12.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-119-1.webp",
+        "/images/products/nova-119-2.webp",
+        "/images/products/nova-119-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Olay"
+        },
+        {
+          "label": "SKU",
+          "value": "SKI-OLA-OLA-119"
+        }
+      ],
+      "whatsIncluded": [
+        "Olay Ultra Moisture Shea Butter Body Wash"
+      ],
+      "stock": 34,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-120",
+      "name": "Vaseline Men Body and Face Lotion",
+      "slug": "vaseline-men-body-and-face-lotion",
+      "category": "beauty",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+      "shortDescription": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin.",
+      "price": 9.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-120-1.webp",
+        "/images/products/nova-120-2.webp",
+        "/images/products/nova-120-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Vaseline"
+        },
+        {
+          "label": "SKU",
+          "value": "SKI-VAS-VAS-120"
+        }
+      ],
+      "whatsIncluded": [
+        "Vaseline Men Body and Face Lotion"
+      ],
+      "stock": 95,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-43",
+      "name": "Decoration Swing",
+      "slug": "decoration-swing",
+      "category": "home",
+      "collection": [
+        "modern"
+      ],
+      "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+      "shortDescription": "The Decoration Swing is a charming addition to your home decor.",
+      "price": 59.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-43-1.webp",
+        "/images/products/nova-43-2.webp",
+        "/images/products/nova-43-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "HOM-BRD-DEC-043"
+        }
+      ],
+      "whatsIncluded": [
+        "Decoration Swing"
+      ],
+      "stock": 47,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-44",
+      "name": "Family Tree Photo Frame",
+      "slug": "family-tree-photo-frame",
+      "category": "home",
+      "collection": [
+        "modern"
+      ],
+      "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+      "shortDescription": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories.",
+      "price": 29.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-44-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "HOM-BRD-FAM-044"
+        }
+      ],
+      "whatsIncluded": [
+        "Family Tree Photo Frame"
+      ],
+      "stock": 77,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-45",
+      "name": "House Showpiece Plant",
+      "slug": "house-showpiece-plant",
+      "category": "home",
+      "collection": [
+        "modern"
+      ],
+      "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+      "shortDescription": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance.",
+      "price": 39.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-45-1.webp",
+        "/images/products/nova-45-2.webp",
+        "/images/products/nova-45-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "HOM-BRD-HOU-045"
+        }
+      ],
+      "whatsIncluded": [
+        "House Showpiece Plant"
+      ],
+      "stock": 28,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-46",
+      "name": "Plant Pot",
+      "slug": "plant-pot",
+      "category": "home",
+      "collection": [
+        "modern"
+      ],
+      "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+      "shortDescription": "The Plant Pot is a stylish container for your favorite plants.",
+      "price": 14.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-46-1.webp",
+        "/images/products/nova-46-2.webp",
+        "/images/products/nova-46-3.webp",
+        "/images/products/nova-46-4.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "HOM-BRD-PLA-046"
+        }
+      ],
+      "whatsIncluded": [
+        "Plant Pot"
+      ],
+      "stock": 59,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-13",
+      "name": "Bedside Table African Cherry",
+      "slug": "bedside-table-african-cherry",
+      "category": "home",
+      "collection": [
+        "modern"
+      ],
+      "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+      "shortDescription": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance..",
+      "price": 299.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-13-1.webp",
+        "/images/products/nova-13-2.webp",
+        "/images/products/nova-13-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Furniture Co."
+        },
+        {
+          "label": "SKU",
+          "value": "FUR-FUR-BED-013"
+        }
+      ],
+      "whatsIncluded": [
+        "Bedside Table African Cherry"
+      ],
+      "stock": 64,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-182",
+      "name": "Green Crystal Earring",
+      "slug": "green-crystal-earring",
+      "category": "accessories",
+      "collection": [
+        "urban"
+      ],
+      "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+      "shortDescription": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal.",
+      "price": 29.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-182-1.webp",
+        "/images/products/nova-182-2.webp",
+        "/images/products/nova-182-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "WOM-BRD-GRE-182"
+        }
+      ],
+      "whatsIncluded": [
+        "Green Crystal Earring"
+      ],
+      "stock": 54,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-183",
+      "name": "Green Oval Earring",
+      "slug": "green-oval-earring",
+      "category": "accessories",
+      "collection": [
+        "urban"
+      ],
+      "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+      "shortDescription": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape.",
+      "price": 24.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-183-1.webp",
+        "/images/products/nova-183-2.webp",
+        "/images/products/nova-183-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "WOM-BRD-GRE-183"
+        }
+      ],
+      "whatsIncluded": [
+        "Green Oval Earring"
+      ],
+      "stock": 73,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-184",
+      "name": "Tropical Earring",
+      "slug": "tropical-earring",
+      "category": "accessories",
+      "collection": [
+        "urban"
+      ],
+      "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+      "shortDescription": "The Tropical Earring is a fun and playful accessory inspired by tropical elements.",
+      "price": 19.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-184-1.webp",
+        "/images/products/nova-184-2.webp",
+        "/images/products/nova-184-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "WOM-BRD-TRO-184"
+        }
+      ],
+      "whatsIncluded": [
+        "Tropical Earring"
+      ],
+      "stock": 1,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-93",
+      "name": "Brown Leather Belt Watch",
+      "slug": "brown-leather-belt-watch",
+      "category": "accessories",
+      "collection": [
+        "urban"
+      ],
+      "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+      "shortDescription": "The Brown Leather Belt Watch is a stylish timepiece with a classic design.",
+      "price": 89.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-93-1.webp",
+        "/images/products/nova-93-2.webp",
+        "/images/products/nova-93-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Fashion Timepieces"
+        },
+        {
+          "label": "SKU",
+          "value": "MEN-FAS-BRO-093"
+        }
+      ],
+      "whatsIncluded": [
+        "Brown Leather Belt Watch"
+      ],
+      "stock": 32,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-154",
+      "name": "Black Sun Glasses",
+      "slug": "black-sun-glasses",
+      "category": "accessories",
+      "collection": [
+        "urban"
+      ],
+      "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+      "shortDescription": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses.",
+      "price": 29.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-154-1.webp",
+        "/images/products/nova-154-2.webp",
+        "/images/products/nova-154-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Fashion Shades"
+        },
+        {
+          "label": "SKU",
+          "value": "SUN-FAS-BLA-154"
+        }
+      ],
+      "whatsIncluded": [
+        "Black Sun Glasses"
+      ],
+      "stock": 60,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-156",
+      "name": "Green and Black Glasses",
+      "slug": "green-and-black-glasses",
+      "category": "accessories",
+      "collection": [
+        "urban"
+      ],
+      "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+      "shortDescription": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection.",
+      "price": 34.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-156-1.webp",
+        "/images/products/nova-156-2.webp",
+        "/images/products/nova-156-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Fashion Shades"
+        },
+        {
+          "label": "SKU",
+          "value": "SUN-FAS-GRE-156"
+        }
+      ],
+      "whatsIncluded": [
+        "Green and Black Glasses"
+      ],
+      "stock": 24,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-137",
+      "name": "American Football",
+      "slug": "american-football",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport.",
+      "shortDescription": "The American Football is a classic ball used in American football games.",
+      "price": 19.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-137-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "SPO-BRD-AME-137"
+        }
+      ],
+      "whatsIncluded": [
+        "American Football"
+      ],
+      "stock": 53,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-138",
+      "name": "Baseball Ball",
+      "slug": "baseball-ball",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is designed for pitching, hitting, and fielding in the game of baseball.",
+      "shortDescription": "The Baseball Ball is a standard baseball used in baseball games.",
+      "price": 8.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-138-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "SPO-BRD-BAS-138"
+        }
+      ],
+      "whatsIncluded": [
+        "Baseball Ball"
+      ],
+      "stock": 100,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-139",
+      "name": "Baseball Glove",
+      "slug": "baseball-glove",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
+      "shortDescription": "The Baseball Glove is a protective glove worn by baseball players.",
+      "price": 24.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-139-1.webp",
+        "/images/products/nova-139-2.webp",
+        "/images/products/nova-139-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "SPO-BRD-BAS-139"
+        }
+      ],
+      "whatsIncluded": [
+        "Baseball Glove"
+      ],
+      "stock": 22,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-140",
+      "name": "Basketball",
+      "slug": "basketball",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+      "shortDescription": "The Basketball is a standard ball used in basketball games.",
+      "price": 14.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-140-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "SPO-BRD-BAS-140"
+        }
+      ],
+      "whatsIncluded": [
+        "Basketball"
+      ],
+      "stock": 75,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-143",
+      "name": "Cricket Bat",
+      "slug": "cricket-bat",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
+      "shortDescription": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball.",
+      "price": 29.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-143-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "SPO-BRD-CRI-143"
+        }
+      ],
+      "whatsIncluded": [
+        "Cricket Bat"
+      ],
+      "stock": 98,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-147",
+      "name": "Football",
+      "slug": "football",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
+      "shortDescription": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer).",
+      "price": 17.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-147-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "SPO-BRD-FOO-147"
+        }
+      ],
+      "whatsIncluded": [
+        "Football"
+      ],
+      "stock": 96,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-151",
+      "name": "Tennis Ball",
+      "slug": "tennis-ball",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Tennis Ball is a standard ball used in the sport of tennis. It is designed for bouncing and hitting with tennis rackets during matches or practice sessions.",
+      "shortDescription": "The Tennis Ball is a standard ball used in the sport of tennis.",
+      "price": 6.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-151-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "SPO-BRD-TEN-151"
+        }
+      ],
+      "whatsIncluded": [
+        "Tennis Ball"
+      ],
+      "stock": 28,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-152",
+      "name": "Tennis Racket",
+      "slug": "tennis-racket",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
+      "shortDescription": "The Tennis Racket is an essential piece of equipment used in the sport of tennis.",
+      "price": 49.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-152-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "SPO-BRD-TEN-152"
+        }
+      ],
+      "whatsIncluded": [
+        "Tennis Racket"
+      ],
+      "stock": 6,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-153",
+      "name": "Volleyball",
+      "slug": "volleyball",
+      "category": "fitness",
+      "collection": [
+        "selfcare"
+      ],
+      "description": "The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and spiking over the net during volleyball matches.",
+      "shortDescription": "The Volleyball is a standard ball used in the sport of volleyball.",
+      "price": 11.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-153-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "SPO-BRD-VOL-153"
+        }
+      ],
+      "whatsIncluded": [
+        "Volleyball"
+      ],
+      "stock": 0,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-172",
+      "name": "Blue Women's Handbag",
+      "slug": "blue-women-s-handbag",
+      "category": "travel",
+      "collection": [
+        "travel"
+      ],
+      "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+      "shortDescription": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use.",
+      "price": 49.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-172-1.webp",
+        "/images/products/nova-172-2.webp",
+        "/images/products/nova-172-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Fashionista"
+        },
+        {
+          "label": "SKU",
+          "value": "WOM-FAS-BLU-172"
+        }
+      ],
+      "whatsIncluded": [
+        "Blue Women's Handbag"
+      ],
+      "stock": 76,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-173",
+      "name": "Heshe Women's Leather Bag",
+      "slug": "heshe-women-s-leather-bag",
+      "category": "travel",
+      "collection": [
+        "travel"
+      ],
+      "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+      "shortDescription": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman.",
+      "price": 129.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-173-1.webp",
+        "/images/products/nova-173-2.webp",
+        "/images/products/nova-173-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Heshe"
+        },
+        {
+          "label": "SKU",
+          "value": "WOM-HES-HES-173"
+        }
+      ],
+      "whatsIncluded": [
+        "Heshe Women's Leather Bag"
+      ],
+      "stock": 99,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-174",
+      "name": "Prada Women Bag",
+      "slug": "prada-women-bag",
+      "category": "travel",
+      "collection": [
+        "travel"
+      ],
+      "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+      "shortDescription": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury.",
+      "price": 599.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-174-1.webp",
+        "/images/products/nova-174-2.webp",
+        "/images/products/nova-174-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Prada"
+        },
+        {
+          "label": "SKU",
+          "value": "WOM-PRA-PRA-174"
+        }
+      ],
+      "whatsIncluded": [
+        "Prada Women Bag"
+      ],
+      "stock": 75,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-175",
+      "name": "White Faux Leather Backpack",
+      "slug": "white-faux-leather-backpack",
+      "category": "travel",
+      "collection": [
+        "travel"
+      ],
+      "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+      "shortDescription": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman.",
+      "price": 39.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-175-1.webp",
+        "/images/products/nova-175-2.webp",
+        "/images/products/nova-175-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Urban Chic"
+        },
+        {
+          "label": "SKU",
+          "value": "WOM-URB-WHI-175"
+        }
+      ],
+      "whatsIncluded": [
+        "White Faux Leather Backpack"
+      ],
+      "stock": 39,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-176",
+      "name": "Women Handbag Black",
+      "slug": "women-handbag-black",
+      "category": "travel",
+      "collection": [
+        "travel"
+      ],
+      "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+      "shortDescription": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits.",
+      "price": 59.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-176-1.webp",
+        "/images/products/nova-176-2.webp",
+        "/images/products/nova-176-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Elegance Collection"
+        },
+        {
+          "label": "SKU",
+          "value": "WOM-ELE-WOM-176"
+        }
+      ],
+      "whatsIncluded": [
+        "Women Handbag Black"
+      ],
+      "stock": 11,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-105",
+      "name": "Apple MagSafe Battery Pack",
+      "slug": "apple-magsafe-battery-pack",
+      "category": "travel",
+      "collection": [
+        "travel"
+      ],
+      "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+      "shortDescription": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone.",
+      "price": 99.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-105-1.webp",
+        "/images/products/nova-105-2.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Apple"
+        },
+        {
+          "label": "SKU",
+          "value": "MOB-APP-APP-105"
+        }
+      ],
+      "whatsIncluded": [
+        "Apple MagSafe Battery Pack"
+      ],
+      "stock": 1,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-107",
+      "name": "Beats Flex Wireless Earphones",
+      "slug": "beats-flex-wireless-earphones",
+      "category": "travel",
+      "collection": [
+        "travel"
+      ],
+      "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+      "shortDescription": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience.",
+      "price": 49.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-107-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Beats"
+        },
+        {
+          "label": "SKU",
+          "value": "MOB-BEA-BEA-107"
+        }
+      ],
+      "whatsIncluded": [
+        "Beats Flex Wireless Earphones"
+      ],
+      "stock": 50,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-111",
+      "name": "Selfie Stick Monopod",
+      "slug": "selfie-stick-monopod",
+      "category": "travel",
+      "collection": [
+        "travel"
+      ],
+      "description": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
+      "shortDescription": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo.",
+      "price": 12.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-111-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "SnapTech"
+        },
+        {
+          "label": "SKU",
+          "value": "MOB-SNA-SEL-111"
+        }
+      ],
+      "whatsIncluded": [
+        "Selfie Stick Monopod"
+      ],
+      "stock": 11,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-158",
+      "name": "Sunglasses",
+      "slug": "sunglasses",
+      "category": "travel",
+      "collection": [
+        "travel"
+      ],
+      "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+      "shortDescription": "The Sunglasses offer a classic and simple design with a focus on functionality.",
+      "price": 22.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-158-1.webp",
+        "/images/products/nova-158-2.webp",
+        "/images/products/nova-158-3.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Fashion Shades"
+        },
+        {
+          "label": "SKU",
+          "value": "SUN-FAS-SUN-158"
+        }
+      ],
+      "whatsIncluded": [
+        "Sunglasses"
+      ],
+      "stock": 27,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-48",
+      "name": "Bamboo Spatula",
+      "slug": "bamboo-spatula",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+      "shortDescription": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo.",
+      "price": 7.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-48-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-BAM-048"
+        }
+      ],
+      "whatsIncluded": [
+        "Bamboo Spatula"
+      ],
+      "stock": 37,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-49",
+      "name": "Black Aluminium Cup",
+      "slug": "black-aluminium-cup",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+      "shortDescription": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages.",
+      "price": 5.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-49-1.webp",
+        "/images/products/nova-49-2.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-BLA-049"
+        }
+      ],
+      "whatsIncluded": [
+        "Black Aluminium Cup"
+      ],
+      "stock": 75,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-50",
+      "name": "Black Whisk",
+      "slug": "black-whisk",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+      "shortDescription": "The Black Whisk is a kitchen essential for whisking and beating ingredients.",
+      "price": 9.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-50-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-BLA-050"
+        }
+      ],
+      "whatsIncluded": [
+        "Black Whisk"
+      ],
+      "stock": 73,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-53",
+      "name": "Chopping Board",
+      "slug": "chopping-board",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.",
+      "shortDescription": "The Chopping Board is an essential kitchen accessory for food preparation.",
+      "price": 12.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-53-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-CHO-053"
+        }
+      ],
+      "whatsIncluded": [
+        "Chopping Board"
+      ],
+      "stock": 14,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-54",
+      "name": "Citrus Squeezer Yellow",
+      "slug": "citrus-squeezer-yellow",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds a cheerful touch to your kitchen gadgets.",
+      "shortDescription": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits.",
+      "price": 8.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-54-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-CIT-054"
+        }
+      ],
+      "whatsIncluded": [
+        "Citrus Squeezer Yellow"
+      ],
+      "stock": 22,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-55",
+      "name": "Egg Slicer",
+      "slug": "egg-slicer",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect for salads, sandwiches, and other dishes where sliced eggs are desired.",
+      "shortDescription": "The Egg Slicer is a convenient tool for slicing boiled eggs evenly.",
+      "price": 6.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-55-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-SLI-055"
+        }
+      ],
+      "whatsIncluded": [
+        "Egg Slicer"
+      ],
+      "stock": 40,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-59",
+      "name": "Glass",
+      "slug": "glass",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages. Its clear design allows you to enjoy the colors and textures of your drinks.",
+      "shortDescription": "The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages.",
+      "price": 4.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-59-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-GLA-059"
+        }
+      ],
+      "whatsIncluded": [
+        "Glass"
+      ],
+      "stock": 46,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-62",
+      "name": "Ice Cube Tray",
+      "slug": "ice-cube-tray",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Ice Cube Tray is a practical accessory for making ice cubes in various shapes. Perfect for keeping your drinks cool and adding a fun element to your beverages.",
+      "shortDescription": "The Ice Cube Tray is a practical accessory for making ice cubes in various shapes.",
+      "price": 5.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-62-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-CUB-062"
+        }
+      ],
+      "whatsIncluded": [
+        "Ice Cube Tray"
+      ],
+      "stock": 13,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-65",
+      "name": "Lunch Box",
+      "slug": "lunch-box",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments for different foods, it's perfect for on-the-go dining.",
+      "shortDescription": "The Lunch Box is a convenient and portable container for packing and carrying your meals.",
+      "price": 12.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-65-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-LUN-065"
+        }
+      ],
+      "whatsIncluded": [
+        "Lunch Box"
+      ],
+      "stock": 94,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-67",
+      "name": "Mug Tree Stand",
+      "slug": "mug-tree-stand",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs easily accessible and neatly displayed in your kitchen.",
+      "shortDescription": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs.",
+      "price": 15.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-67-1.webp",
+        "/images/products/nova-67-2.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-TRE-067"
+        }
+      ],
+      "whatsIncluded": [
+        "Mug Tree Stand"
+      ],
+      "stock": 88,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    },
+    {
+      "id": "nova-73",
+      "name": "Spice Rack",
+      "slug": "spice-rack",
+      "category": "lifestyle",
+      "collection": [
+        "essentials",
+        "modern"
+      ],
+      "description": "The Spice Rack is a convenient organizer for your spices and seasonings. Keep your kitchen essentials within reach and neatly arranged with this stylish spice rack.",
+      "shortDescription": "The Spice Rack is a convenient organizer for your spices and seasonings.",
+      "price": 19.99,
+      "originalPrice": null,
+      "discount": null,
+      "rating": 0,
+      "reviewCount": 0,
+      "images": [
+        "/images/products/nova-73-1.webp"
+      ],
+      "colors": [],
+      "sizes": [],
+      "specifications": [
+        {
+          "label": "Brand",
+          "value": "Unbranded"
+        },
+        {
+          "label": "SKU",
+          "value": "KIT-BRD-SPI-073"
+        }
+      ],
+      "whatsIncluded": [
+        "Spice Rack"
+      ],
+      "stock": 79,
+      "badge": "new",
+      "featured": false,
+      "bestseller": false,
+      "newArrival": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "description": "Timeless pieces for the modern wardrobe",
+      "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1559582798-678dfc71ccd8?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1544923246-77307dd628b9?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1520975954732-35dd22210014?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1589310243389-9b1b7bbbfe19?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1626497764746-6dc36546b388?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1620799140408-67cf0d13bc1b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1516762689617-e1cffcef479d?w=600&h=800&fit=crop"
+      ]
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "description": "Smart technology for everyday life",
+      "image": "/images/categories/electronics.webp",
+      "images": [
+        "/images/categories/electronics.webp"
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "Beauty",
+      "description": "Premium skincare and cosmetics",
+      "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1601049541289-9cb868fdbe19?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1570194065650-d99fb4b38b15?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1541643600914-78b084683601?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1629196914379-29fdfa8f7d6b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1596755100009-9891c914e1b4?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1519415945364-9f7a7cbc77da?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1522337367281-5f59d64e0475?w=600&h=800&fit=crop"
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home & Living",
+      "description": "Elevate your living space",
+      "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1580301762395-21ce84d00bc6?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1612196808214-5a96559165a8?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1578749556935-ef88814b29c3?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1581783342308-afdd155d057a?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1602928321679-560bb453f190?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1608571423902-eed4a5ed8108?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=600&h=800&fit=crop"
+      ]
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories",
+      "description": "Finishing touches that matter",
+      "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1559563362-c667ba5f5480?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1547996663-db8308d6e161?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1577803645773-f96470509666?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1509695507497-903c140c43b0?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1563903530908-afdd155d057a?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&h=800&fit=crop"
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness",
+      "description": "Gear for your active lifestyle",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1574680096141-1cddd32e04ca?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1534258936925-c48947387e3b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&h=800&fit=crop"
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "Lifestyle",
+      "description": "Curated essentials for daily living",
+      "image": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=600&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1472851294608-415522f96319?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1544161515-4be289fbecef?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&h=800&fit=crop"
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "description": "Journey in style and comfort",
+      "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&h=800&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1523906834684-a7c7b0eea44c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1499678123379-43f253293144?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1488085068223-6e93f5d8a4a2?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1523906834684-a7c7b0eea44c?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=600&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1499678123379-43f253293144?w=600&h=800&fit=crop"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "essentials",
+      "name": "The Essentials",
+      "description": "Foundational pieces for every day",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&h=600&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1620799140408-67cf0d13bc1b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800&h=600&fit=crop"
+      ]
+    },
+    {
+      "id": "urban",
+      "name": "Urban Edit",
+      "description": "City-ready style and function",
+      "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1444723121867-c61267198d6c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1444723121867-c61267198d6c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&h=600&fit=crop"
+      ]
+    },
+    {
+      "id": "modern",
+      "name": "Modern Living",
+      "description": "Contemporary home essentials",
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&h=600&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1580301762395-21ce84d00bc6?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1602928321679-560bb453f190?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1608571423902-eed4a5ed8108?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1513506003901-1e6a229e2d48?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1540932296774-3ed6d23f9b58?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1601049541289-9cb868fdbe19?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800&h=600&fit=crop"
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Everyday Tech",
+      "description": "Technology that simplifies life",
+      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=600&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1531297424006-db9b9ac5a7d5?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1550009158-9ebf69056955?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1588508065123-287b28e013da?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1498049860654-af1a5c5668ba?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1599669454699-248893623440?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1558537348-c0f8e733989d?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1612444530582-fc66183b16f7?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1595225476474-87563907a212?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1618384887929-92ec4c1e72e1?w=800&h=600&fit=crop"
+      ]
+    },
+    {
+      "id": "selfcare",
+      "name": "Self Care",
+      "description": "Rituals for wellbeing",
+      "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&h=600&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1544161515-4be289fbecef?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1601049541289-9cb868fdbe19?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1570194065650-d99fb4b38b15?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1602928321679-560bb453f190?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1608571423902-eed4a5ed8108?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&h=600&fit=crop"
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel Edit",
+      "description": "Adventure-ready essentials",
+      "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&h=600&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1523906834684-a7c7b0eea44c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1499678123379-43f253293144?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1488085068223-6e93f5d8a4a2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1523906834684-a7c7b0eea44c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1499678123379-43f253293144?w=800&h=600&fit=crop"
+      ]
+    }
+  ]
+}

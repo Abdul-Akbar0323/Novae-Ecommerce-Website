@@ -1,0 +1,6 @@
+Executed: npm run build --prefix novae/frontend
+Exit code: 0
+TypeScript: passed
+Vite 5.4.21 production build: passed
+1682 modules transformed
+Built assets: index.html 1.23 kB; CSS 32.88 kB; JS 411.07 kB (gzip 121.63 kB)

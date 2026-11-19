@@ -1,0 +1,48 @@
+services:
+  db:
+    image: postgres:16.6-bookworm
+    environment:
+      POSTGRES_DB: novae
+      POSTGRES_USER: novae
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U novae -d novae"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  mail:
+    image: axllent/mailpit:v1.21.8
+    ports:
+      - "127.0.0.1:8025:8025"
+      - "127.0.0.1:1025:1025"
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3001"
+      - "127.0.0.1:8080:3001"
+    environment:
+      DATABASE_URL: postgresql://novae:${POSTGRES_PASSWORD}@db:5432/novae
+      APP_ORIGIN: ${APP_ORIGIN:-http://localhost:8080}
+      ADDITIONAL_APP_ORIGINS: ${ADDITIONAL_APP_ORIGINS:-http://localhost:3000}
+      NODE_ENV: ${NODE_ENV:-development}
+      PORT: 3001
+      SMTP_HOST: mail
+      SMTP_PORT: 1025
+      UPLOAD_DIR: /app/backend/uploads
+      SHIPPING_COUNTRIES: ${SHIPPING_COUNTRIES:-United States,Canada,United Kingdom,Australia,Pakistan}
+      STANDARD_SHIPPING_CENTS: ${STANDARD_SHIPPING_CENTS:-30000}
+      FREE_SHIPPING_CENTS: ${FREE_SHIPPING_CENTS:-10000}
+    volumes:
+      - uploads:/app/backend/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+      mail:
+        condition: service_started
+volumes:
+  postgres_data:
+  uploads:

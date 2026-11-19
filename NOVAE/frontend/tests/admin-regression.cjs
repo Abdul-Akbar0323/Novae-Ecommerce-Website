@@ -1,0 +1,232 @@
+// Run with Vite running: node tests/admin-regression.cjs
+// Requires Playwright: npm install --no-save playwright && npx playwright install chromium
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+(async()=>{
+ const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE?{executablePath:process.env.CHROMIUM_EXECUTABLE,args:['--no-sandbox','--disable-dev-shm-usage','--no-zygote','--single-process','--use-gl=angle','--use-angle=swiftshader','--disable-gpu']}: {})});
+ try{
+ const page=await browser.newPage(); const errors=[];const writes=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const dashboard={orders:2,customers:1,collectedRevenue:1200,pending:1};
+ const category={id:'fashion',name:'Test category',description:'Test description',image:'/images/categories/electronics.webp',images:[]};
+ const product={id:'test-product',name:'Test product',slug:'test-product',category:'fashion',collection:[],priceCents:960,active:true,description:'Test description',shortDescription:'Test',images:[category.image,'/images/products/gallery.webp'],colors:[],sizes:[],specifications:[],whatsIncluded:[],featured:false,bestseller:false,newArrival:false,badge:null,originalPrice:12,discount:20,stock:5,variants:[{id:'v1',color:'',size:'',stock:5,active:true}]};
+ const order={id:'o1',orderNumber:'ORDER-TEST',total:1200,status:'placed',fulfillment:'unfulfilled',paymentStatus:'unpaid',address:{fullName:'Test Buyer',email:'buyer@example.test',phone:'123',address:'Test Road',city:'Test City',country:'Test Country'},items:[],history:[],refunds:[]};
+ const rows={orders:[order],products:[product],categories:[category],inventory:[{id:'s1',variantId:'v1',delta:5,reason:'Initial stock'}],coupons:[{code:'TEST10',percent:10,minimum:0,maxUses:100,used:0,expiresAt:'2027-01-01T00:00:00.000Z',active:true}],reviews:[{id:'r1',productId:product.id,rating:5,title:'Test review',content:'Test content',approved:false,verified:true}],contacts:[{id:'c1',name:'Test sender',email:'sender@example.test',subject:'Test subject',message:'Test message',status:'new'}],customers:[{id:'u1',name:'Test customer',email:'buyer@example.test'}],audit:[{id:'a1',action:'Test audit'}]};
+ let failedTab='',delayOrders=false,invalid=false,savedSiteContent=null,categoryRecords=[category],requestedProductCategory='';
+ page.on('dialog',dialog=>dialog.accept());
+ await page.route('**/api/v1/**',async route=>{
+  const url=new URL(route.request().url());const path=url.pathname.replace('/api/v1','');
+  if(path==='/admin/site-content'&&route.request().method()==='PUT'){savedSiteContent=route.request().postDataJSON();writes.push({path,body:savedSiteContent});return route.fulfill({json:{ok:true}});}
+  if(path.startsWith('/admin/categories/')&&route.request().method()==='PUT'){
+   const body=route.request().postDataJSON();const index=categoryRecords.findIndex(item=>item.id===body.id);
+   if(index<0)categoryRecords.push(body);else categoryRecords[index]=body;
+   writes.push({path,body});return route.fulfill({json:{ok:true}});
+  }
+  if(path.startsWith('/admin/categories/')&&route.request().method()==='DELETE'){
+   const id=decodeURIComponent(path.split('/').pop());
+   rows.products=rows.products.map(item=>item.category===id?{...item,category:null}:item);
+   categoryRecords=categoryRecords.filter(item=>item.id!==id);writes.push({path});return route.fulfill({json:{ok:true}});
+  }
+  if(path.startsWith('/admin/products/')&&path.endsWith('/permanent')&&route.request().method()==='DELETE'){
+   const id=decodeURIComponent(path.split('/').slice(-2,-1)[0]);
+   rows.products=rows.products.filter(item=>item.id!==id);writes.push({path});return route.fulfill({json:{ok:true}});
+  }
+  if(path==='/admin/uploads'){
+   const body=route.request().postDataBuffer()?.toString()||'';
+   const name=body==='new-category-image'?'new-category.png':body==='category-gallery-image'?'category-gallery.png':body==='replacement-image'?'category-replacement.png':'test.png';
+   return route.fulfill({json:{url:`/images/uploads/${name}`}});
+  }
+  if(route.request().method()!=='GET'){writes.push({path,body:route.request().postDataJSON()});return route.fulfill({json:{ok:true}});}
+  if(path==='/session')return route.fulfill({json:{csrf:'test',user:{role:'ADMIN'}}});
+  if(path==='/catalogue')return route.fulfill({json:{products:[],reviews:[],categories:categoryRecords,collections:[{id:'summer',name:'Test collection'}]}});
+  if(path==='/products'){requestedProductCategory=url.searchParams.get('category')||'';return route.fulfill({json:{items:[],count:0,page:1}});}
+  if(path==='/site-content'||path==='/admin/site-content')return route.fulfill({json:savedSiteContent});
+  if(path.startsWith('/admin/')){
+   const tab=path.split('/')[2];
+   if(tab===failedTab)return route.fulfill({status:503,json:{error:'Database unavailable'}});
+   if(tab==='orders'&&delayOrders)await new Promise(r=>setTimeout(r,600));
+   return route.fulfill({json:invalid?{error:'Bad response'}:tab==='dashboard'?dashboard:tab==='categories'?categoryRecords:rows[tab]||[]});
+  }
+  return route.fulfill({json:[]});
+ });
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/admin');
+ const tab=name=>page.getByRole('button',{name,exact:true});
+ await page.getByText('Total revenue',{exact:true}).waitFor();
+ assert.equal(await tab('collections').count(),0);
+ // Populated tabs catch both object-to-list crashes and mismatched list renderers.
+ for(const name of Object.keys(rows)){
+  await tab(name).click();await page.locator('article').first().waitFor();
+  assert.equal(await page.locator('article').count(),rows[name].length);
+  await tab('dashboard').click();await page.getByText('Total revenue',{exact:true}).waitFor();
+ }
+ console.log('PASS: all admin sections load, collections tab is absent, and dashboard remains reachable');
+ await tab('products').click();await page.getByRole('button',{name:'Edit product',exact:true}).click();
+ await page.getByLabel('Name',{exact:true}).fill('Updated product');
+ await page.getByRole('button',{name:'Save changes',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).path,'/admin/products/test-product');assert.equal(writes.at(-1).body.name,'Updated product');
+ assert.equal(writes.at(-1).body.priceCents,1200);assert.equal(writes.at(-1).body.discount,20);
+ console.log('PASS: product editor sends the update and reloads');
+ await page.getByRole('button',{name:'Edit product',exact:true}).click();
+ assert.equal(await page.getByLabel('Regular price (cents)',{exact:true}).inputValue(),'1200');
+ await page.getByLabel('Discount percent (optional)',{exact:true}).fill('30');
+ await page.getByRole('button',{name:'Save changes',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).body.priceCents,1200);assert.equal(writes.at(-1).body.discount,30);
+ console.log('PASS: increasing the discount keeps the regular price as the calculation base');
+ await page.getByRole('button',{name:'Edit product',exact:true}).click();
+ await page.getByLabel('Upload new main image').setInputFiles({name:'product.png',mimeType:'image/png',buffer:Buffer.from('test')});
+ await page.getByText("Image uploaded. Don't forget to save changes!",{exact:true}).waitFor();
+ await page.getByRole('button',{name:'Save changes',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();
+ assert.deepEqual(writes.at(-1).body.images,['/images/uploads/test.png','/images/products/gallery.webp']);
+ console.log('PASS: uploaded product cover replaces the old cover and preserves its gallery');
+ await page.getByRole('button',{name:'Add product',exact:true}).click();
+ await page.getByLabel('Product ID',{exact:true}).fill('newly-added-product');
+ await page.getByLabel('Product SKU',{exact:true}).fill('NEW-SKU-001');
+ await page.getByLabel('Name',{exact:true}).fill('Newly added product');
+ await page.getByLabel('Slug',{exact:true}).fill('newly-added-product');
+ await page.getByLabel('Regular price (cents)',{exact:true}).fill('2500');
+ await page.getByLabel('Stock quantity',{exact:true}).fill('12');
+ await page.getByLabel('Category').selectOption('fashion');
+ await page.getByLabel('Description',{exact:true}).fill('Complete product description');
+ assert.equal(await page.getByLabel('Active',{exact:true}).isChecked(),true);
+ await page.getByLabel('Upload new main image').setInputFiles({name:'new-product.png',mimeType:'image/png',buffer:Buffer.from('test')});
+ await page.getByText("Image uploaded. Don't forget to save changes!",{exact:true}).waitFor();
+ await page.locator('form.panel').last().getByRole('button',{name:'Add product',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).path,'/admin/products');
+ assert.equal(writes.at(-1).body.name,'Newly added product');
+ assert.equal(writes.at(-1).body.id,'newly-added-product');
+ assert.equal(writes.at(-1).body.sku,'NEW-SKU-001');
+ assert.equal(writes.at(-1).body.slug,'newly-added-product');
+ assert.equal(writes.at(-1).body.priceCents,2500);
+ assert.equal(writes.at(-1).body.stock,12);
+ assert.equal(writes.at(-1).body.category,'fashion');
+ assert.equal(writes.at(-1).body.description,'Complete product description');
+ assert.equal(writes.at(-1).body.active,true);
+ assert.deepEqual(writes.at(-1).body.images,['/images/uploads/test.png']);
+ console.log('PASS: new product saves its details as active and uses the uploaded image');
+ await tab('categories').click();await page.getByRole('button',{name:'Edit',exact:true}).click();
+ const categoryUploadChooser=page.waitForEvent('filechooser');
+ await page.getByRole('button',{name:'Upload Image'}).click();
+ await (await categoryUploadChooser).setFiles({name:'category.png',mimeType:'image/png',buffer:Buffer.from('test')});
+ await page.getByText("Image uploaded. Don't forget to save changes!",{exact:true}).waitFor();
+ assert.equal(await page.getByLabel('Category image URL').inputValue(),'/images/uploads/test.png');
+ assert.equal(await page.locator('img[alt="Category image preview"]').getAttribute('src'),'/images/uploads/test.png');
+ await page.getByRole('button',{name:'Save changes',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).path,'/admin/categories/fashion');
+ assert.equal(writes.at(-1).body.image,'/images/uploads/test.png');
+ await page.getByRole('link',{name:'Storefront'}).click();
+ const categoryImage=page.locator('img[alt="Test category"]');
+ await categoryImage.waitFor();assert.equal(await categoryImage.getAttribute('src'),'/images/uploads/test.png');
+ await page.reload();await page.locator('img[alt="Test category"]').waitFor();
+ assert.equal(await page.locator('img[alt="Test category"]').getAttribute('src'),'/images/uploads/test.png');
+ console.log('PASS: uploaded category image is saved and shown on the storefront');
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/admin');
+ await tab('categories').click();await page.getByRole('button',{name:'Edit',exact:true}).click();
+ await page.getByRole('button',{name:'Remove category image'}).click();
+ assert.equal(await page.getByLabel('Category image URL').inputValue(),'');
+ await page.getByRole('button',{name:'Save changes',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).body.image,'');
+ await page.getByRole('link',{name:'Storefront'}).click();
+ assert.equal(await page.locator('img[alt="Test category"]').count(),0);
+ console.log('PASS: removing a category image clears it from the database payload and storefront');
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/admin');
+ await page.getByText('Total revenue',{exact:true}).waitFor();await tab('categories').click();
+ await page.getByRole('button',{name:'Add category',exact:true}).click();
+ await page.getByLabel('Name',{exact:true}).fill('Electronics');
+ await page.getByLabel('Description',{exact:true}).fill('Electronic accessories');
+ const newCategoryUpload=page.waitForEvent('filechooser');
+ await page.getByRole('button',{name:'Upload Image'}).click();
+ await (await newCategoryUpload).setFiles({name:'electronics.png',mimeType:'image/png',buffer:Buffer.from('new-category-image')});
+ await page.getByLabel('Upload gallery image').setInputFiles({name:'electronics-gallery.png',mimeType:'image/png',buffer:Buffer.from('category-gallery-image')});
+ await page.getByText("Image uploaded. Don't forget to save changes!",{exact:true}).waitFor();
+ await page.getByRole('button',{name:'Save changes',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).path,'/admin/categories/electronics');
+ assert.equal(writes.at(-1).body.name,'Electronics');
+ assert.equal(writes.at(-1).body.description,'Electronic accessories');
+ assert.equal(writes.at(-1).body.image,'/images/uploads/new-category.png');
+ assert.deepEqual(writes.at(-1).body.images,['/images/uploads/category-gallery.png']);
+ await page.getByRole('link',{name:'Storefront'}).click();
+ await page.locator('img[alt="Electronics"]').waitFor();
+ assert.equal(await page.locator('img[alt="Electronics"]').getAttribute('src'),'/images/uploads/new-category.png');
+ await page.locator('a[href="/shop?category=Electronics"]').click();
+ await page.getByRole('heading',{name:'Electronics',exact:true}).waitFor();
+ assert.equal(requestedProductCategory,'Electronics');
+ await page.reload();await page.getByRole('heading',{name:'Electronics',exact:true}).waitFor();
+ console.log('PASS: new category is created from its name, appears on the storefront, filters products, and survives refresh');
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/admin');
+ await page.getByText('Total revenue',{exact:true}).waitFor();await tab('categories').click();
+ const electronicsRow=page.locator('article').filter({hasText:'Electronics'}).first();
+ await electronicsRow.getByRole('button',{name:'Edit',exact:true}).click();
+ await page.getByLabel('Upload Image').setInputFiles({name:'replacement.png',mimeType:'image/png',buffer:Buffer.from('replacement-image')});
+ await page.getByText("Image uploaded. Don't forget to save changes!",{exact:true}).waitFor();
+ assert.equal(await page.getByLabel('Category image URL').inputValue(),'/images/uploads/category-replacement.png');
+ await page.getByRole('button',{name:'Save changes',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).body.image,'/images/uploads/category-replacement.png');
+ await page.getByRole('link',{name:'Storefront'}).click();
+ assert.equal(await page.locator('img[alt="Electronics"]').getAttribute('src'),'/images/uploads/category-replacement.png');
+ console.log('PASS: category image can be replaced from the PC and updates the storefront');
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/admin');
+ await page.getByText('Total revenue',{exact:true}).waitFor();await tab('categories').click();
+ await page.locator('article').filter({hasText:'Electronics'}).first().getByRole('button',{name:'Edit',exact:true}).click();
+ await page.getByRole('button',{name:'Remove category image'}).click();
+ await page.getByRole('button',{name:'Save changes',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).body.image,'');
+ await page.getByRole('link',{name:'Storefront'}).click();
+ assert.equal(await page.locator('img[alt="Electronics"]').count(),0);
+ await page.reload();assert.equal(await page.locator('img[alt="Electronics"]').count(),0);
+ console.log('PASS: category image removal persists and does not render a stale image');
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/admin');
+ await page.getByText('Total revenue',{exact:true}).waitFor();await tab('categories').click();
+ const removableCategory=page.locator('article').filter({hasText:'Electronics'}).first();
+ await removableCategory.getByRole('button',{name:'Delete',exact:true}).click();
+ await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).path,'/admin/categories/electronics');
+ await page.getByRole('link',{name:'Storefront'}).click();
+ assert.equal(await page.getByRole('heading',{name:'Electronics',exact:true}).count(),0);
+ console.log('PASS: unused category deletion removes it from the storefront');
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/admin');
+ await page.getByText('Total revenue',{exact:true}).waitFor();await tab('categories').click();
+ await page.locator('article').filter({hasText:'Test category'}).first().getByRole('button',{name:'Delete',exact:true}).click();
+ await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).path,'/admin/categories/fashion');
+ assert.equal(rows.products.length,1);
+ assert.equal(rows.products[0].category,null);
+ await page.getByRole('link',{name:'Storefront'}).click();
+ assert.equal(await page.getByRole('heading',{name:'Test category',exact:true}).count(),0);
+ console.log('PASS: deleting a category detaches its products without deleting them');
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/admin');
+ await page.getByText('Total revenue',{exact:true}).waitFor();
+ await tab('orders').click();await page.getByRole('button',{name:'Mark confirmed',exact:true}).click();await page.getByText('Saved',{exact:true}).waitFor();assert.equal(writes.at(-1).body.status,'confirmed');
+ console.log('PASS: order status action');
+ delayOrders=true;await tab('dashboard').click();await page.getByText('Total revenue',{exact:true}).waitFor();
+ await tab('orders').click();await tab('products').click();await page.getByText('Test product',{exact:true}).waitFor();await page.waitForTimeout(800);assert.equal(await page.getByText('Test product',{exact:true}).count(),1);delayOrders=false;
+ console.log('PASS: delayed response cannot overwrite another tab');
+ failedTab='contacts';await tab('contacts').click();await page.getByRole('alert').waitFor();assert.match(await page.getByRole('alert').innerText(),/Database unavailable/);assert.equal(await page.getByText('Loading contacts…',{exact:true}).count(),0);
+ failedTab='';await page.getByRole('button',{name:'Retry',exact:true}).click();await page.getByText('Test subject',{exact:true}).waitFor();
+ console.log('PASS: API failure and retry recovery');
+ invalid=true;await tab('inventory').click();await page.getByRole('alert').waitFor();assert.match(await page.getByRole('alert').innerText(),/Unexpected admin response/);invalid=false;
+ rows.customers=[];await tab('customers').click();await page.getByText('No records.',{exact:true}).waitFor();
+ console.log('PASS: malformed response and empty state');
+ await tab('content').click();await page.getByRole('button',{name:'Save website content',exact:true}).waitFor();
+ await page.getByLabel('Brand name').fill('Updated Brand');
+ await page.locator('input[type=file]').first().setInputFiles({name:'hero.png',mimeType:'image/png',buffer:Buffer.from('test')});
+ await page.getByText('Image uploaded. Save website content to publish it.',{exact:true}).waitFor();
+ assert.equal(await page.getByLabel('Slide image URL').first().inputValue(),'/images/uploads/test.png');
+ await page.getByText('About page',{exact:true}).click();
+ await page.getByLabel('Hero heading').first().fill('Updated story');
+ await page.getByRole('button',{name:'Save website content',exact:true}).click();
+ await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).path,'/admin/site-content');assert.equal(writes.at(-1).body.brandName,'Updated Brand');assert.equal(writes.at(-1).body.about.heroTitle,'Updated story');assert.equal(writes.at(-1).body.home.heroSlides[0].image,'/images/uploads/test.png');
+ await page.getByRole('link',{name:'Updated Brand home'}).waitFor();
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/about');
+ await page.getByRole('heading',{name:'Updated story'}).waitFor();
+ console.log('PASS: website content editor persists changes and refreshes the header');
+ await page.goto((process.env.STORE_URL||'http://127.0.0.1:5173')+'/admin');
+ await page.getByText('Total revenue',{exact:true}).waitFor();await tab('products').click();
+ await page.locator('article').filter({hasText:'Test product'}).getByRole('button',{name:'Permanently delete',exact:true}).click();
+ await page.getByText('Saved',{exact:true}).waitFor();
+ assert.equal(writes.at(-1).path,'/admin/products/test-product/permanent');
+ assert.equal(rows.products.length,0);
+ console.log('PASS: permanent product deletion uses its dedicated endpoint and removes the product');
+ assert.deepEqual(errors,[]);console.log('PASS: no uncaught browser errors');
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

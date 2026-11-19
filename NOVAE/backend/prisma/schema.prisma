@@ -1,0 +1,296 @@
+generator client {
+ provider = "prisma-client-js"
+}
+datasource db {
+ provider = "postgresql"
+ url = env("DATABASE_URL")
+}
+model User {
+ id String @id @default(uuid())
+ email String @unique
+ name String
+ passwordHash String
+ role String @default("CUSTOMER")
+ verified Boolean @default(false)
+ preferences Json @default("{}")
+ createdAt DateTime @default(now())
+ sessions Session[]
+ tokens Token[]
+ addresses Address[]
+ cart Cart?
+ wishlist Wishlist[]
+ orders Order[]
+ reviews Review[]
+ audits Audit[]
+}
+model Session {
+ id String @id
+ csrf String
+ userId String?
+ user User? @relation(fields:[userId],references:[id],onDelete:Cascade)
+ cart Cart?
+ expiresAt DateTime
+ @@index([expiresAt])
+}
+model Token {
+ id String @id
+ userId String
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ kind String
+ expiresAt DateTime
+ @@index([userId,kind])
+}
+model Address {
+ id String @id @default(uuid())
+ userId String
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ data Json
+ createdAt DateTime @default(now())
+ @@index([userId])
+}
+model Category {
+ id String @id
+ name String
+ description String
+ image String
+ images String[]
+ products Product[]
+}
+model Collection {
+ id String @id
+ name String
+ description String
+ image String
+ images String[]
+ products ProductCollection[]
+}
+model Product {
+ id String @id
+ slug String @unique
+ name String
+ categoryId String?
+ category Category? @relation(fields:[categoryId],references:[id],onDelete:SetNull)
+ price Int
+ currency String @default("USD")
+ active Boolean @default(true)
+ data Json
+ createdAt DateTime @default(now())
+ images ProductImage[]
+ collections ProductCollection[]
+ variants Variant[]
+ wishlist Wishlist[]
+ reviews Review[]
+ orderItems OrderItem[]
+ @@index([categoryId,active])
+}
+model ProductImage {
+ id String @id @default(uuid())
+ productId String
+ product Product @relation(fields:[productId],references:[id],onDelete:Cascade)
+ url String
+ position Int
+ @@unique([productId,position])
+}
+model ProductCollection {
+ productId String
+ collectionId String
+ product Product @relation(fields:[productId],references:[id],onDelete:Cascade)
+ collection Collection @relation(fields:[collectionId],references:[id],onDelete:Cascade)
+ @@id([productId,collectionId])
+}
+model Variant {
+ id String @id
+ sku String @unique
+ productId String
+ product Product @relation(fields:[productId],references:[id])
+ color String @default("")
+ size String @default("")
+ stock Int
+ active Boolean @default(true)
+ cartItems CartItem[]
+ movements StockMovement[]
+ orderItems OrderItem[]
+ @@unique([productId,color,size])
+}
+model StockMovement {
+ id String @id @default(uuid())
+ variantId String
+ variant Variant @relation(fields:[variantId],references:[id])
+ delta Int
+ reason String
+ reference String?
+ createdAt DateTime @default(now())
+ @@index([variantId,createdAt])
+}
+model Cart {
+ id String @id @default(uuid())
+ sessionId String? @unique
+ session Session? @relation(fields:[sessionId],references:[id],onDelete:Cascade)
+ userId String? @unique
+ user User? @relation(fields:[userId],references:[id],onDelete:Cascade)
+ items CartItem[]
+ migrated Boolean @default(false)
+ updatedAt DateTime @updatedAt
+}
+model CartItem {
+ id String @id @default(uuid())
+ cartId String
+ cart Cart @relation(fields:[cartId],references:[id],onDelete:Cascade)
+ variantId String
+ variant Variant @relation(fields:[variantId],references:[id])
+ quantity Int
+ @@unique([cartId,variantId])
+}
+model Wishlist {
+ userId String
+ productId String
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ product Product @relation(fields:[productId],references:[id],onDelete:Cascade)
+ createdAt DateTime @default(now())
+ @@id([userId,productId])
+}
+model Order {
+ id String @id @default(uuid())
+ orderNumber String @unique
+ userId String?
+ user User? @relation(fields:[userId],references:[id])
+ ownerSession String
+ idempotencyKey String @unique
+ requestHash String
+ status String @default("placed")
+ fulfillment String @default("unfulfilled")
+ paymentStatus String @default("unpaid")
+ paymentMethod String @default("cod")
+ currency String @default("USD")
+ subtotal Int
+ discount Int
+ shipping Int
+ tax Int
+ total Int
+ address Json
+ shippingMethod String
+ tracking String?
+ createdAt DateTime @default(now())
+ items OrderItem[]
+ history OrderHistory[]
+ payments PaymentAttempt[]
+ redemption Redemption?
+ refunds Refund[]
+ @@index([userId,createdAt])
+ @@index([ownerSession])
+}
+model OrderItem {
+ id String @id @default(uuid())
+ orderId String
+ order Order @relation(fields:[orderId],references:[id])
+ variantId String
+ variant Variant @relation(fields:[variantId],references:[id])
+ productId String
+ product Product @relation(fields:[productId],references:[id])
+ name String
+ image String
+ color String
+ size String
+ unitPrice Int
+ quantity Int
+}
+model OrderHistory {
+ id String @id @default(uuid())
+ orderId String
+ order Order @relation(fields:[orderId],references:[id])
+ status String
+ note String
+ createdAt DateTime @default(now())
+}
+model PaymentAttempt {
+ id String @id @default(uuid())
+ orderId String
+ order Order @relation(fields:[orderId],references:[id])
+ provider String
+ status String
+ amount Int
+ currency String
+ providerReference String? @unique
+ createdAt DateTime @default(now())
+}
+model PaymentEvent {
+ id String @id
+ provider String
+ processedAt DateTime @default(now())
+}
+model Refund {
+ id String @id @default(uuid())
+ orderId String
+ order Order @relation(fields:[orderId],references:[id])
+ status String @default("requested")
+ amount Int
+ reference String?
+ createdAt DateTime @default(now())
+}
+model Coupon {
+ code String @id
+ percent Int
+ minimum Int @default(0)
+ maxUses Int
+ used Int @default(0)
+ expiresAt DateTime
+ active Boolean @default(true)
+ redemptions Redemption[]
+}
+model Redemption {
+ id String @id @default(uuid())
+ couponCode String
+ coupon Coupon @relation(fields:[couponCode],references:[code])
+ orderId String @unique
+ order Order @relation(fields:[orderId],references:[id])
+}
+model Review {
+ id String @id @default(uuid())
+ productId String
+ userId String
+ product Product @relation(fields:[productId],references:[id])
+ user User @relation(fields:[userId],references:[id])
+ rating Int
+ title String
+ content String
+ verified Boolean @default(false)
+ approved Boolean @default(false)
+ createdAt DateTime @default(now())
+ @@unique([userId,productId])
+}
+model Contact {
+ id String @id @default(uuid())
+ name String
+ email String
+ subject String
+ message String
+ status String @default("new")
+ createdAt DateTime @default(now())
+}
+model Newsletter {
+ email String @id
+ createdAt DateTime @default(now())
+}
+model Audit {
+ id String @id @default(uuid())
+ actorId String
+ actor User @relation(fields:[actorId],references:[id])
+ action String
+ target String
+ createdAt DateTime @default(now())
+}
+model EmailJob {
+ id String @id @default(uuid())
+ recipient String
+ subject String
+ text String
+ attempts Int @default(0)
+ nextAttempt DateTime @default(now())
+ sentAt DateTime?
+ createdAt DateTime @default(now())
+}
+model SiteContent {
+ id String @id @default("storefront")
+ data Json
+ updatedAt DateTime @updatedAt
+}

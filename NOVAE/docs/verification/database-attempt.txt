@@ -1,0 +1,48 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> novae-api@1.0.0 test
+> node --import tsx --test tests/*.test.ts
+
+✔ password hash is salted and checks the actual password (645.779953ms)
+✔ checkout rejects browser prices, totals and user IDs (5.388225ms)
+✔ address requires delivery and contact fields (0.954221ms)
+✔ quote uses cents and half-up tax rounding (5.591668ms)
+✔ quote rejects insufficient stock (1.648294ms)
+✔ coupon discount uses integer rounding and reduces tax base (0.73225ms)
+✔ invalid, expired and exhausted coupons are rejected (1.594923ms)
+✔ shipping eligibility is enforced (0.277437ms)
+{"requestId":"cd7ad249-11cb-4eba-884c-4c9ad02059f7","method":"GET","status":500,"ms":162}
+{"requestId":"0c4dbd79-732a-4fc6-82bc-a73e34aa8e36","method":"GET","status":500,"ms":8}
+{"requestId":"0f5c21b7-0e46-4e75-b22f-939450f77286","method":"GET","status":500,"ms":9}
+✖ database-backed API journey and security regression suite (1541.690343ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2277.554808
+
+✖ failing tests:
+
+test at tests/integration.test.ts:1:218
+✖ database-backed API journey and security regression suite (1541.690343ms)
+  PrismaClientInitializationError: 
+  Invalid `db.product.findFirst()` invocation in
+  /workspace/scratch/82233596e912/novae/backend/tests/integration.test.ts:9:76
+  
+    6 function client(){let cookie='',csrf='';return {async call(path:string,method='GET',body?:unknown,headers:Record<string,string>={}){const r=await fetch(base+path,{method,headers:{'Content-Type':'application/json',Cookie:cookie,'X-CSRF-Token':csrf,...headers},...(body===undefined?{}:{body:JSON.stringify(body)})});const c=r.headers.get('set-cookie');if(c)cookie=c.split(';')[0];const data=await r.json();if(path==='/session')csrf=data.csrf;return {status:r.status,data}},async init(){await this.call('/session')},async login(email:string,password:string){const r=await this.call('/auth/login','POST',{email,password});await this.init();return r}}}
+    7 const a=client(),b=client(),admin=client();const id=randomUUID();const email=`api-${id}@example.test`,password='test-password-12345';
+    8 try{
+  → 9 await a.init();await b.init();await admin.init();const p=await db.product.findFirst(
+  Can't reach database server at `127.0.0.1:5432`
+  
+  Please make sure your database server is running at `127.0.0.1:5432`.
+      at ei.handleRequestError (/workspace/scratch/82233596e912/novae/backend/node_modules/@prisma/client/src/runtime/RequestHandler.ts:242:13)
+      at ei.handleAndLogRequestError (/workspace/scratch/82233596e912/novae/backend/node_modules/@prisma/client/src/runtime/RequestHandler.ts:174:12)
+      at ei.request (/workspace/scratch/82233596e912/novae/backend/node_modules/@prisma/client/src/runtime/RequestHandler.ts:143:12)
+      at async a (/workspace/scratch/82233596e912/novae/backend/node_modules/@prisma/client/src/runtime/getPrismaClient.ts:833:24)
+      at async TestContext.<anonymous> (/workspace/scratch/82233596e912/novae/backend/tests/integration.test.ts:9:59)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)

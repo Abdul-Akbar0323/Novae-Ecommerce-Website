@@ -1,0 +1,31 @@
+name: Commerce verification
+on: [push, pull_request]
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16.6-bookworm
+        env:
+          POSTGRES_USER: novae
+          POSTGRES_PASSWORD: ephemeral_ci_password
+          POSTGRES_DB: novae_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U novae -d novae_test"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      DATABASE_URL: postgresql://novae:ephemeral_ci_password@localhost:5432/novae_test
+      NODE_ENV: test
+      RUN_DB_TESTS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+        working-directory: backend
+      - run: npm run db:generate && npm run db:migrate && npm run db:seed && npm run db:seed && npm run build && npm test
+        working-directory: backend
+      - run: npm ci && npm run build
+        working-directory: frontend

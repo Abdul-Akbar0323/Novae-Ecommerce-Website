@@ -1,0 +1,22 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> novae-api@1.0.0 test
+> node --import tsx --test tests/*.test.ts
+
+✔ password hash is salted and checks the actual password (299.631377ms)
+✔ checkout rejects browser prices, totals and user IDs (5.242644ms)
+✔ address requires delivery and contact fields (0.679395ms)
+✔ quote uses cents and half-up tax rounding (2.704755ms)
+✔ quote rejects insufficient stock (0.920036ms)
+✔ coupon discount uses integer rounding and reduces tax base (0.611952ms)
+✔ invalid, expired and exhausted coupons are rejected (1.178396ms)
+✔ shipping eligibility is enforced (0.274487ms)
+﹣ database-backed API journey and security regression suite (1.006027ms) # SKIP
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 946.055246
