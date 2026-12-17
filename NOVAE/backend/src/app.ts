@@ -7,7 +7,7 @@ import {register as support} from './modules/support.js';
 import {register as administration} from './modules/administration.js';
 import express from 'express';
 import cookieParser from 'cookie-parser';
-import {default as helmet} from 'helmet';
+import helmet from 'helmet';
 import {rateLimit} from 'express-rate-limit';
 import {z} from 'zod';
 import path from 'node:path';
