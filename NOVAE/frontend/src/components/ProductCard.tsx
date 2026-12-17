@@ -2,6 +2,7 @@ import { Heart } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useWishlist } from '@/context/WishlistContext';
 import { categories } from '@/data/products';
+import { getProductImageSources } from '@/lib/product-images';
 import type { Product } from '@/types';
 import { formatPrice } from '@/utils/helpers';
 
@@ -18,6 +19,8 @@ export default function ProductCard({ product }: ProductCardProps) {
     .filter((value, index, values): value is string => Boolean(value) && values.indexOf(value) === index)
     .join(' | ') || product.shortDescription;
   const [mainImage, secondImage] = product.images || [];
+  const mainImageSources = mainImage ? getProductImageSources(mainImage) : null;
+  const secondImageSources = secondImage ? getProductImageSources(secondImage) : null;
 
   return (
     <article className="group min-w-0">
@@ -27,21 +30,25 @@ export default function ProductCard({ product }: ProductCardProps) {
           className="block overflow-hidden bg-stone-100"
           aria-label={`View ${product.name}`}
         >
-          <div data-product-image className="relative aspect-[3/4] overflow-hidden">
-            {mainImage && (
+          <div data-product-image className="relative overflow-hidden">
+            {mainImage && mainImageSources && (
               <img
-                src={mainImage}
+                src={mainImageSources.src}
+                srcSet={mainImageSources.srcSet}
+                sizes="(min-width: 64em) 25vw, (min-width: 40em) 33vw, 50vw"
                 alt={product.name}
                 loading="lazy"
                 decoding="async"
-                className={`h-full w-full object-contain transition-opacity duration-300 ${
+                className={`block h-auto w-full object-contain transition-opacity duration-300 ${
                   secondImage ? 'group-hover:opacity-0' : ''
                 }`}
               />
             )}
-            {secondImage && (
+            {secondImage && secondImageSources && (
               <img
-                src={secondImage}
+                src={secondImageSources.src}
+                srcSet={secondImageSources.srcSet}
+                sizes="(min-width: 64em) 25vw, (min-width: 40em) 33vw, 50vw"
                 alt=""
                 aria-hidden="true"
                 loading="lazy"

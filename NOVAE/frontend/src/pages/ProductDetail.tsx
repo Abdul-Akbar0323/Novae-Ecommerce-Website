@@ -24,6 +24,7 @@ import { formatPrice } from '@/utils/helpers';
 import ProductGrid from '@/components/ProductGrid';
 import Rating from '@/components/ui/Rating';
 import { useSiteContent } from '@/context/SiteContentContext';
+import { getProductImageSources } from '@/lib/product-images';
 
 type SectionId = 'details' | 'shipping' | 'specs';
 
@@ -84,6 +85,7 @@ export default function ProductDetail() {
 
   const selectedProductImage =
     product.images[selectedImage] ?? product.images[0] ?? '';
+  const productImageSources = getProductImageSources(selectedProductImage);
 
   const handleAddToCart = async () => {
     if(purchasing.current)return;
@@ -161,9 +163,14 @@ export default function ProductDetail() {
         <div className="space-y-6">
           <div className="relative rounded-3xl border border-nova-200 overflow-hidden bg-white shadow-sm">
             <img
-              src={selectedProductImage}
+              src={productImageSources.src}
+              srcSet={productImageSources.srcSet}
+              sizes="(min-width: 45em) 40vw, (min-width: 30em) 50vw, 80vw"
               alt={product.name}
-              className="w-full h-[360px] sm:h-[520px] object-contain p-6"
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+              className="block h-auto w-full object-contain"
             />
           </div>
 
@@ -180,7 +187,7 @@ export default function ProductDetail() {
                 } bg-nova-50`}
               >
                 <img
-                  src={image}
+                  src={getProductImageSources(image).src}
                   alt={`${product.name} ${index + 1}`}
                   className="h-24 w-full object-contain p-2"
                 />
@@ -540,7 +547,9 @@ export default function ProductDetail() {
           </button>
 
           <img
-            src={selectedProductImage}
+            src={productImageSources.src}
+            srcSet={productImageSources.srcSet}
+            sizes="(min-width: 45em) 40vw, (min-width: 30em) 50vw, 80vw"
             alt={product.name}
             className="max-h-[90vh] max-w-full object-contain"
             onClick={(e) => e.stopPropagation()}

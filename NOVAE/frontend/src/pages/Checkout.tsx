@@ -7,6 +7,7 @@ import { useCart } from '@/context/CartContext';
 import { formatPrice } from '@/utils/helpers';
 import { useToast } from '@/context/ToastContext';
 import { useSiteContent } from '@/context/SiteContentContext';
+import { getProductImageSources } from '@/lib/product-images';
 
 export default function Checkout() {
   const { content } = useSiteContent();
@@ -267,7 +268,7 @@ export default function Checkout() {
               <div className="space-y-3 mb-4 max-h-60 overflow-y-auto">
                 {items.map((item) => (
                   <div key={`${item.product.id}-${item.color}-${item.size}`} className="flex gap-3">
-                    <img src={item.product.images[0]} alt="" className="w-12 h-16 object-cover rounded" />
+                    <img src={getProductImageSources(item.product.images[0]).src} alt="" className="w-12 h-16 object-contain rounded" />
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-medium text-nova-900 line-clamp-1">{item.product.name}</p>
                       <p className="text-xs text-nova-500">Qty: {item.quantity}</p>

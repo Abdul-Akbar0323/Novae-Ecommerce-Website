@@ -289,7 +289,7 @@ function AdminSection({ tab, setTab }: { tab: string; setTab: (tab: string) => v
   return (
     <div className="section-padding pt-28 pb-20">
       <div className="flex justify-between mb-7">
-        <h1 className="text-3xl font-semibold">NOVAÉ Administration</h1>
+        <h1 className="text-3xl font-semibold">Nadeem Administration</h1>
         <Link to="/" className="btn-secondary">Storefront</Link>
       </div>
 

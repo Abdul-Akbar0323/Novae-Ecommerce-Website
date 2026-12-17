@@ -5,6 +5,7 @@ import { useCart } from '@/context/CartContext';
 import { formatPrice } from '@/utils/helpers';
 import Rating from '@/components/ui/Rating';
 import { useSiteContent } from '@/context/SiteContentContext';
+import { getProductImageSources } from '@/lib/product-images';
 
 export default function Wishlist() {
   const { content } = useSiteContent();
@@ -31,8 +32,8 @@ export default function Wishlist() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {items.map(({ product }) => (
             <div key={product.id} className="group relative bg-white border border-nova-100 rounded-lg overflow-hidden hover:shadow-md transition-shadow">
-              <Link to={`/product/${product.slug}`} className="block aspect-[3/4] overflow-hidden bg-nova-100">
-                <img src={product.images[0]} alt={product.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <Link to={`/product/${product.slug}`} className="block overflow-hidden bg-nova-100">
+                <img src={getProductImageSources(product.images[0]).src} alt={product.name} className="block h-auto w-full object-contain group-hover:scale-105 transition-transform duration-500" />
               </Link>
 
               <button 

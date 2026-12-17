@@ -8,6 +8,7 @@ import { formatPrice } from '@/utils/helpers';
 import { getFeaturedProducts } from '@/data/products';
 import ProductGrid from '@/components/ProductGrid';
 import { useSiteContent } from '@/context/SiteContentContext';
+import { getProductImageSources } from '@/lib/product-images';
 
 export default function Cart() {
   const { content } = useSiteContent();
@@ -57,7 +58,7 @@ export default function Cart() {
             {items.map((item) => (
               <div key={`${item.product.id}-${item.color}-${item.size}`} className="flex gap-4 md:gap-6 pb-6 border-b border-nova-100">
                 <Link to={`/product/${item.product.slug}`} className="w-24 h-32 md:w-32 md:h-40 flex-shrink-0 bg-nova-100">
-                  <img src={item.product.images[0]} alt={item.product.name} className="w-full h-full object-cover" />
+                  <img src={getProductImageSources(item.product.images[0]).src} alt={item.product.name} className="w-full h-full object-contain" />
                 </Link>
                 <div className="flex-1 min-w-0">
                   {!item.available&&<p className="text-red-700 text-sm">This quantity is unavailable. Reduce it or remove the item before checkout.</p>}

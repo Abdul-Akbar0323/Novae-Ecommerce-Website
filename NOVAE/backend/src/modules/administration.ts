@@ -162,7 +162,7 @@ const productInput=z.object({
  sku:z.string().trim().min(1).max(80),
  name:z.string().trim().min(2).max(150),
  slug:z.string().regex(/^[a-z0-9-]+$/).max(180),
- category:z.string().max(80).default(''),
+ category:z.string().max(80).nullable().transform(value=>value??'').default(''),
  collection:z.array(z.string()).max(20),
  priceCents:z.number().int().min(1).max(100000000),
  stock:z.number().int().min(0).max(1000000),

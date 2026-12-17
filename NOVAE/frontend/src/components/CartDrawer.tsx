@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useCart } from '@/context/CartContext';
 import { formatPrice } from '@/utils/helpers';
+import { getProductImageSources } from '@/lib/product-images';
 
 type CartDrawerProps = { isOpen: boolean; onClose: () => void };
 export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
@@ -30,7 +31,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
       {!loading && !error && items.length === 0 && <div className="py-10"><p>Your cart is empty.</p><Link onClick={onClose} to="/shop" className="btn-primary mt-5">Continue shopping</Link></div>}
       <div className="flex-1 space-y-5">
         {items.map(item => <div key={item.id} className="flex gap-3 border-b pb-5">
-          <Link to={`/product/${item.product.slug}`} onClick={onClose}><img src={item.product.images[0]} alt={item.product.name} className="w-16 h-20 object-contain" /></Link>
+          <Link to={`/product/${item.product.slug}`} onClick={onClose}><img src={getProductImageSources(item.product.images[0]).src} alt={item.product.name} className="w-16 h-20 object-contain" /></Link>
           <div className="flex-1"><p className="font-medium">{item.product.name}</p><p className="text-sm text-nova-500">{[item.color, item.size].filter(Boolean).join(' · ')}</p>
             {!item.available && <p className="text-red-700 text-sm">Unavailable quantity. Reduce it or remove this item.</p>}
             <div className="flex items-center gap-3 mt-3">
