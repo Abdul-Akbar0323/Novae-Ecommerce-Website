@@ -1,3 +1,4 @@
+
 import { createRequire } from 'node:module';
 
 import { limit, secure, cookieName } from './security.js';
@@ -20,7 +21,6 @@ import { randomUUID } from 'node:crypto';
 import { db, random, hash, fail, HttpError } from './core.js';
 
 // Load Helmet through its CommonJS export.
-// This avoids the TypeScript NodeNext default-import compatibility issue.
 const require = createRequire(import.meta.url);
 
 const helmet = require('helmet') as (
@@ -74,6 +74,7 @@ app.use((req, res, next) => {
             JSON.stringify({
                 requestId: res.getHeader('X-Request-ID'),
                 method: req.method,
+                path: req.originalUrl,
                 status: res.statusCode,
                 ms: Date.now() - start
             })
@@ -186,7 +187,7 @@ api.use(async (req: any, res, next) => {
         ) {
             fail(
                 403,
-                'This website address is not allowed by the API. Set APP_ORIGIN or ADDITIONAL_APP_ORIGINS to the exact browser address (including port), then restart the backend.'
+                'This website address is not allowed by the API. Set APP_ORIGIN or ADDITIONAL_APP_ORIGINS to the exact browser address.'
             );
         }
 
@@ -292,7 +293,7 @@ app.get('/{*splat}', (_req, res) => {
     );
 });
 
-// Global error handler
+// Global error handler with detailed logging
 app.use(
     (
         err: any,
@@ -300,6 +301,18 @@ app.use(
         res: any,
         _next: any
     ) => {
+        const requestId = res.getHeader('X-Request-ID');
+
+        // Log actual error in Vercel Runtime Logs
+        console.error('[NOVAE API ERROR]', {
+            requestId,
+            name: err?.name,
+            message: err?.message,
+            code: err?.code,
+            meta: err?.meta,
+            stack: err?.stack
+        });
+
         if (err instanceof z.ZodError) {
             return res.status(400).json({
                 error: err.issues
@@ -314,9 +327,9 @@ app.use(
         const status =
             err instanceof HttpError
                 ? err.status
-                : err.code === 'P2002'
+                : err?.code === 'P2002'
                     ? 409
-                    : err.code === 'P2025'
+                    : err?.code === 'P2025'
                         ? 404
                         : 500;
 
@@ -328,7 +341,7 @@ app.use(
                         ? err.message
                         : 'Resource conflict or not found',
 
-            requestId: res.getHeader('X-Request-ID')
+            requestId
         });
     }
 );
