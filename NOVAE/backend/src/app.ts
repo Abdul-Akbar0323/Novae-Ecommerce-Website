@@ -20,7 +20,7 @@ import { randomUUID } from 'node:crypto';
 
 import { db, random, hash, fail, HttpError } from './core.js';
 
-// Load Helmet through its CommonJS export.
+// Load Helmet through its CommonJS export
 const require = createRequire(import.meta.url);
 
 const helmet = require('helmet') as (
@@ -273,25 +273,6 @@ app.use(
         }
     )
 );
-
-// Existing local frontend static serving
-app.use(
-    express.static(
-        path.resolve(
-            process.env.FRONTEND_DIST || '../frontend/dist'
-        )
-    )
-);
-
-// Frontend route fallback
-app.get('/{*splat}', (_req, res) => {
-    res.sendFile(
-        path.resolve(
-            process.env.FRONTEND_DIST || '../frontend/dist',
-            'index.html'
-        )
-    );
-});
 
 // Global error handler with detailed logging
 app.use(
