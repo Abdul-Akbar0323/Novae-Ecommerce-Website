@@ -51,7 +51,8 @@ app.use(
                 imgSrc: [
                     "'self'",
                     'data:',
-                    'https://images.unsplash.com'
+                    'https://images.unsplash.com',
+                    'https://*.public.blob.vercel-storage.com'
                 ],
                 connectSrc: ["'self'"],
                 upgradeInsecureRequests:
